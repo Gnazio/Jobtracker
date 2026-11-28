@@ -2420,5 +2420,35 @@
   "dottorato_affine": false,
   "caratteri": 43132,
   "letto_il": "2026-11-26"
+ },
+ "2c883499-1f46-48eb-a5e9-b2ce6568b3ef": {
+  "classi": [
+   "L-8"
+  ],
+  "nomi": [
+   "Ingegneria Biomedica"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 52727,
+  "letto_il": "2026-11-28"
+ },
+ "b683a7ac-902d-40c1-a925-abbcdd6c83c2": {
+  "classi": [
+   "LM-82"
+  ],
+  "nomi": [
+   "SCIENZE STATISTICHE"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 13751,
+  "letto_il": "2026-11-28"
  }
 }
