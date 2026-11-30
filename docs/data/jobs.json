@@ -1,28 +1,28 @@
 {
- "aggiornato": "2026-11-29T14:01:28+00:00",
+ "aggiornato": "2026-11-30T16:40:10+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 408,
-  "pubblicati": 53,
-  "scartati_distanza": 46,
-  "scartati_profilo": 308,
+  "grezzi": 406,
+  "pubblicati": 52,
+  "scartati_distanza": 43,
+  "scartati_profilo": 311,
   "per_fascia": {
-   "alta": 7,
-   "buona": 26,
-   "possibile": 20
+   "alta": 8,
+   "buona": 23,
+   "possibile": 21
   },
   "per_titolo": {
+   "ignoto": 34,
    "escluso": 16,
-   "ammesso": 2,
-   "ignoto": 35
+   "ammesso": 2
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 403,
+   "annunci": 404,
    "nota": null
   },
   {
@@ -37,6 +37,46 @@
   }
  ],
  "annunci": [
+  {
+   "id": "inpa:d33a5bcbef1e4a7381042dcd6def5f75",
+   "media_id": "f31276c0-8ebe-4c26-b3c1-a9687846c4c5",
+   "fonte": "InPA",
+   "titolo": "Selezione Area dei Funzionari – Settore scientifico-tecnologico – Tempo determinato – Istituto di Management – Scuola Superiore Sant'Anna di Pisa",
+   "figura": "Funzionario scientifico-tecnologico",
+   "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
+   "descrizione": "Selezione pubblica, per titoli ed esami, per l’assunzione di una unità di personale appartenente all’Area dei Funzionari, settore scientifico-tecnologico, con contratto di lavoro subordinato a tempo pieno e determinato della durata di dodici mesi, prorogabile ai sensi della normativa vigente, per le esigenze dell’Istituto di Management della Scuola nell’ambito del progetto di ricerca “COMMONS”.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d33a5bcbef1e4a7381042dcd6def5f75",
+   "pubblicazione": "2026-11-30T08:00:00Z",
+   "scadenza": "2027-01-14T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 108,
+   "tag": [
+    "ente-ricerca",
+    "ai-ml",
+    "ict",
+    "requisiti"
+   ],
+   "motivi": [
+    "scuola superiore sant'anna",
+    "cineca",
+    "analisi dei dati",
+    "area dei funzionari – settore scientific",
+    "settore scientifico-tecnologico",
+    "laurea magistrale"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 45,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
   {
    "id": "inpa:34d64fd6d4ae47a3b8dbc73bd0cb8a2e",
    "media_id": "cc410fba-419a-49d7-984f-7d806c6c570e",
@@ -69,7 +109,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -109,7 +149,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -149,7 +189,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -190,7 +230,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -233,7 +273,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche. Da verificare nel PDF.",
    "titolo_classi": [
@@ -274,7 +314,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Biotecnologie; Scienze Biologiche; Scienze e Tecnologie Farmaceutiche; Scienze e Tecnologie Chimiche. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -319,7 +359,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Statistiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -357,7 +397,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -401,7 +441,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -449,7 +489,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -489,7 +529,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 6/S, 9/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -530,7 +570,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Chimiche; Farmacia e Farmacia Industriale. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -571,7 +611,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: BIOLOGIA. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -608,7 +648,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -643,7 +683,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -676,7 +716,7 @@
     "tecnologo"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -709,7 +749,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche o titoli considerati. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -744,7 +784,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -784,7 +824,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17, LM-41, LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -826,7 +866,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-41. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -865,7 +905,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -900,7 +940,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -940,7 +980,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -978,7 +1018,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1011,110 +1051,11 @@
     "collaboratore tecnico enti di ricerca"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
-  },
-  {
-   "id": "gu:tta20261016attocodiceRedazionale26E05454",
-   "fonte": "Gazzetta Ufficiale",
-   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per l'IRCCS Istituto delle scienze neurologiche. (26E05454) (GU n.80 del 16-10-2026 ) --> Pag. 21",
-   "figura": "",
-   "ente": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per ",
-   "descrizione": "",
-   "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-16&atto.codiceRedazionale=26E05454",
-   "pubblicazione": "2026-10-16T00:00:00Z",
-   "scadenza": null,
-   "scadenza_testo": null,
-   "stato": "Aperto",
-   "posti": null,
-   "procedura": null,
-   "sede": "Sede da verificare",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 52,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "irccs"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": null,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
-   "titolo_classi": []
-  },
-  {
-   "id": "gu:tta20261016attocodiceRedazionale26E05455",
-   "fonte": "Gazzetta Ufficiale",
-   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per l'IRCCS Istituto delle scienze neurologiche. (26E05455) (GU n.80 del 16-10-2026 ) --> Pag. 21",
-   "figura": "",
-   "ente": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per ",
-   "descrizione": "",
-   "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-16&atto.codiceRedazionale=26E05455",
-   "pubblicazione": "2026-10-16T00:00:00Z",
-   "scadenza": null,
-   "scadenza_testo": null,
-   "stato": "Aperto",
-   "posti": null,
-   "procedura": null,
-   "sede": "Sede da verificare",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 52,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "irccs"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": null,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
-   "titolo_classi": []
-  },
-  {
-   "id": "gu:tta20261016attocodiceRedazionale26E05456",
-   "fonte": "Gazzetta Ufficiale",
-   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per l'IRCCS Istituto delle scienze neurologiche. (26E05456) (GU n.80 del 16-10-2026 ) --> Pag. 22",
-   "figura": "",
-   "ente": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, a tempo determinato, per ",
-   "descrizione": "",
-   "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-16&atto.codiceRedazionale=26E05456",
-   "pubblicazione": "2026-10-16T00:00:00Z",
-   "scadenza": null,
-   "scadenza_testo": null,
-   "stato": "Aperto",
-   "posti": null,
-   "procedura": null,
-   "sede": "Sede da verificare",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 52,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "irccs"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": null,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
-   "titolo_classi": []
   },
   {
    "id": "inpa:91c62cff2c924787a1d275d305ca0039",
@@ -1143,7 +1084,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1178,7 +1119,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1219,7 +1160,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 8/S, 81/S, LM-13, LM-54, LM-71, LM-8. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1261,7 +1202,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-16, LM-56, LM-77, LM-82, LM-83. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1301,7 +1242,7 @@
     "ict"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1334,7 +1275,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1367,7 +1308,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1400,7 +1341,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1433,7 +1374,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-18, LM-27, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1471,7 +1412,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1538,7 +1479,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1574,7 +1515,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1610,7 +1551,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1646,7 +1587,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1688,7 +1629,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1724,7 +1665,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1758,7 +1699,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1790,7 +1731,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze ambientali o di titoli. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1815,6 +1756,38 @@
    "sede": "Reggio Emilia",
    "provincia": "Reggio Emilia",
    "km": 111,
+   "ambito": "provincia",
+   "punteggio": 30,
+   "tag": [
+    "ai-ml"
+   ],
+   "motivi": [
+    "ai"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 17,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:050dc1e04a0b44db9a92f061ad784619",
+   "media_id": "acbe4881-4444-4404-b934-1283511af0e9",
+   "fonte": "InPA",
+   "titolo": "Bando di Concorso n. 3 posti Area Istruttori - Camera di Commercio di Modena",
+   "figura": "Istruttore processi organizzativi e di supporto",
+   "ente": "Camera di Commercio, Industria, Artigianato e Agricoltura di Modena",
+   "descrizione": "Concorso pubblico per esami per la copertura di n. 3 posti, di cui 1 posto riservato ai volontari delle Forze Armate, Area degli Istruttori, profilo professionale “istruttore processi organizzativi e di supporto” a tempo indeterminato e pieno nel ruolo organico della Camera di Commercio di Modena.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=050dc1e04a0b44db9a92f061ad784619",
+   "pubblicazione": "2026-11-30T09:30:00Z",
+   "scadenza": "2026-12-18T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 3,
+   "procedura": "ESAMI",
+   "sede": "Modena",
+   "provincia": "Modena",
+   "km": 112,
    "ambito": "provincia",
    "punteggio": 30,
    "tag": [
@@ -1856,7 +1829,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1888,7 +1861,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1920,7 +1893,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1954,7 +1927,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 24,
+   "giorni_rimasti": 23,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1986,7 +1959,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],

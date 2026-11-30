@@ -2450,5 +2450,27 @@
   "dottorato_affine": false,
   "caratteri": 13751,
   "letto_il": "2026-11-28"
+ },
+ "f31276c0-8ebe-4c26-b3c1-a9687846c4c5": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 46629,
+  "letto_il": "2026-11-30"
+ },
+ "acbe4881-4444-4404-b934-1283511af0e9": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43443,
+  "letto_il": "2026-11-30"
  }
 }
