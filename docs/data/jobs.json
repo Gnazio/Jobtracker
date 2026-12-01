@@ -1,28 +1,28 @@
 {
- "aggiornato": "2026-11-30T16:40:10+00:00",
+ "aggiornato": "2026-12-01T23:32:41+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 406,
-  "pubblicati": 52,
-  "scartati_distanza": 43,
-  "scartati_profilo": 311,
+  "grezzi": 410,
+  "pubblicati": 54,
+  "scartati_distanza": 46,
+  "scartati_profilo": 310,
   "per_fascia": {
-   "alta": 8,
-   "buona": 23,
-   "possibile": 21
+   "alta": 17,
+   "buona": 17,
+   "possibile": 20
   },
   "per_titolo": {
-   "ignoto": 34,
-   "escluso": 16,
-   "ammesso": 2
+   "ignoto": 31,
+   "escluso": 13,
+   "ammesso": 10
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 404,
+   "annunci": 408,
    "nota": null
   },
   {
@@ -71,7 +71,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 45,
+   "giorni_rimasti": 43,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -109,13 +109,50 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
     "L-13",
     "LM-6"
    ],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "media_id": "2ef9a1b8-91a4-4236-9477-1fec7c542ada",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.646 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.646 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI INGEGNERIA, ICT E TECNOLOGIE PER L’ENERGIA E I TRASPORTI (DIITET) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 6,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 92,
+   "tag": [
+    "ricerca",
+    "ente-ricerca",
+    "ict"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr",
+    "ict"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
    "titolo_nomi": []
   },
   {
@@ -149,13 +186,223 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
     "68/S",
     "LM-60"
    ],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
+   "media_id": "8b38f3f6-eb94-4f2a-85e1-57d6d82246c7",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.644 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.644 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE UMANE E SOCIALI, PATRIMONIO CULTURALE (DSU) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 3,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
+   "media_id": "6a20e86a-1698-44d7-8b08-a546e8043d1e",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.645 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.645 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 4 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO SCIENZE CHIMICHE E TECNOLOGIE DEI MATERIALI (DSCTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 4,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "media_id": "d60192c2-a88b-4fd1-bb22-47328bf1a3cd",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.647 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.647 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIOMEDICHE (DSBM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 3,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:b468aade966746e7b3ce74d2d179a2d1",
+   "media_id": "90c80b3f-88ea-4212-ad0b-b0ee34118437",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.648 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.648 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIO-AGROALIMENTARI (DISBA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 3,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
+   "media_id": "2a7bc583-dcfc-4d2f-a3d4-fce7117efebf",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.649 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.649 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 8 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE FISICHE E TECNOLOGIE DELLA MATERIA (DSFTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efbbb3dc5ae549fc976910b0c0f58977",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 8,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:f806968982fd4239827d39246c2a27f0",
+   "media_id": "ba429193-60ca-4c11-ae05-1b5da58b4675",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.650 RIC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.650 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE DI SCIENZE DEL SISTEMA TERRA E TECNOLOGIE PER L’AMBIENTE (DSSTTA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f806968982fd4239827d39246c2a27f0",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 6,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
    "titolo_nomi": []
   },
   {
@@ -189,7 +436,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -230,7 +477,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -273,7 +520,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche. Da verificare nel PDF.",
    "titolo_classi": [
@@ -314,7 +561,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Biotecnologie; Scienze Biologiche; Scienze e Tecnologie Farmaceutiche; Scienze e Tecnologie Chimiche. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -329,6 +576,41 @@
     "Scienze e Tecnologie Farmaceutiche",
     "Scienze e Tecnologie Chimiche"
    ]
+  },
+  {
+   "id": "inpa:c1e2557d9f524ef090abe31d31b4551e",
+   "media_id": "3a6845f5-5a12-43d7-82d5-19d2d4eefee1",
+   "fonte": "InPA",
+   "titolo": "SELEZIONE PUBB. N. 1 INCAR. POST-DOC,ART. 22ter L.240/2010,TD 12 m,(GSD) 13/STAT-02 – STATISTICA ECONOMICA, (SSD) STAT-02/A STATISTICA ECONOMICA-DIP.TO SCIENZE ECONOM. E AZIENDALI-UNIV. PARMA",
+   "figura": "conferimento di Incarico Post-Doc",
+   "ente": "Universita' degli Studi di Parma",
+   "descrizione": "PEAT-GENIE svilupperà una piattaforma di intelligenza artificiale modulare e interoperabile per rendere accessibili e utilizzabili grandi quantità di dati ambientali provenienti da infrastrutture di ricerca (Copernicus, Destination Earth e fonti nazionali). Il sistema integra Digital Twin dedicati alle torbiere, in grado di simulare e prevedere dinamiche idrologiche, emissioni di gas serra, biodiversità e cambiamenti nell’uso del suolo. Attraverso interfacce basate su IA, gli utenti potranno interrogare i modelli in linguaggio naturale, esplorare scenari “what-if” e ricevere spiegazioni multil",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c1e2557d9f524ef090abe31d31b4551e",
+   "pubblicazione": "2026-12-01T23:01:00Z",
+   "scadenza": "2026-12-16T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Parma",
+   "provincia": "Parma",
+   "km": 121,
+   "ambito": "provincia",
+   "punteggio": 72,
+   "tag": [
+    "ricerca",
+    "ai-ml"
+   ],
+   "motivi": [
+    "post-doc",
+    "intelligenza artificiale",
+    "statistic"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
+   "titolo_classi": [],
+   "titolo_nomi": []
   },
   {
    "id": "inpa:29e7c363f69f4f6094504df9f0085b14",
@@ -359,13 +641,48 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Statistiche. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Scienze Statistiche"
    ]
+  },
+  {
+   "id": "inpa:db5986409f2e434b9f95bdd5b39395cc",
+   "media_id": "eaf5d971-ebc7-4e4f-bf2e-b4abae9d9a9f",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 367.651 RIC",
+   "figura": "Tecnologo III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 367.651 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 15 UNITÀ DI PERSONALE CON PROFILO DI TECNOLOGO III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI I DIPARTIMENTI DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db5986409f2e434b9f95bdd5b39395cc",
+   "pubblicazione": "2026-11-30T17:00:00Z",
+   "scadenza": "2026-12-30T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 15,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 70,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "tecnologo",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 28,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
+   "titolo_classi": [],
+   "titolo_nomi": []
   },
   {
    "id": "inpa:75d35ef05c984decbbd6cd0324dd0e71",
@@ -397,7 +714,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -441,7 +758,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -489,54 +806,13 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Biologia"
    ]
-  },
-  {
-   "id": "inpa:c1eff271a48d4b7f80def7bf64637e27",
-   "media_id": "254adf41-3f3c-4983-bcb4-cf1ce750aa2a",
-   "fonte": "InPA",
-   "titolo": "N° 1 BORSA DI STUDIO PER TITOLARI PER TITOLARI DI LAUREA MAGISTRALE/SPECIALISTICA IN BIOLOGIA (LM 06 O 6/S) O LAUREA MAGISTRALE/SPECIALISTICA IN BIOTECNOLOGIE MEDICHE, VETERINARIE E FARMACEUTICHE (LM 0 9 – 9/S) PER LO SVOLGIMENTO DI ATTIVITA’ DI STUDIO E DI RICERCA NELL’AMBITO DEL PROGETTO “THE INTERPLAY BETWEEN INBORN ERROR OF IMMUNITY AND BLOOD DISORDERS: UNRAVELLING IMMUNE DEFECTS BEHIND COMMON HAEMATOLOGICAL DISEASES”, A FAVORE DELLA SOS IMMUNOLOGIA ONCOEMATOLOGICA DELL’AOU MEYER IRCCS",
-   "figura": "Biologo-Data manager",
-   "ente": "Azienda Ospedaliero Universitaria Meyer di Firenze",
-   "descrizione": "N° 1 BORSA DI STUDIO PER TITOLARI PER TITOLARI DI LAUREA MAGISTRALE/SPECIALISTICA IN BIOLOGIA (LM 06 O 6/S) O LAUREA MAGISTRALE/SPECIALISTICA IN BIOTECNOLOGIE MEDICHE, VETERINARIE E FARMACEUTICHE (LM 0 9 – 9/S)",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c1eff271a48d4b7f80def7bf64637e27",
-   "pubblicazione": "2026-11-09T11:00:00Z",
-   "scadenza": "2026-11-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 62,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita",
-    "requisiti"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "aou",
-    "laurea magistrale"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 6/S, 9/S. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "6/S",
-    "9/S"
-   ],
-   "titolo_nomi": []
   },
   {
    "id": "inpa:ff458a92889a44eab6dd672068e2340d",
@@ -570,7 +846,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Chimiche; Farmacia e Farmacia Industriale. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -611,7 +887,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: BIOLOGIA. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -648,7 +924,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -683,42 +959,9 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:649b4056f0dc40e3bb13a2007be14df6",
-   "media_id": "b9f7162f-9f54-4ff0-bf14-5d6a27de4472",
-   "fonte": "InPA",
-   "titolo": "Procedura selettiva, per titoli e colloquio, per la trasformazione di contratti o assegni di ricerca in rapporto di lavoro a tempo indeterminato, di n. 2 unità di personale per il profilo di Tecnologo III° livello professionale dell’Istituto Superiore di Sanità. Codice procedura: TI TEC ART12BIS 2026 01",
-   "figura": "Tecnologo III liv.",
-   "ente": "Istituto Superiore di Sanita' - ISS",
-   "descrizione": "TITECART12BIS202601",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=649b4056f0dc40e3bb13a2007be14df6",
-   "pubblicazione": "2026-11-01T23:00:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 2,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 60,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "assegni di ricerca",
-    "tecnologo"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
   },
@@ -749,7 +992,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche o titoli considerati. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -784,7 +1027,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -824,7 +1067,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17, LM-41, LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -837,43 +1080,6 @@
    ],
    "titolo_nomi": [
     "Medicina e chirurgia"
-   ]
-  },
-  {
-   "id": "inpa:3aa75b95a45f401e877de6f9c45e688d",
-   "media_id": "098e1484-9d4e-4c50-9e2a-7c321e60b6f9",
-   "fonte": "InPA",
-   "titolo": "pubblico concorso, per titoli ed esame, per l’assunzione, a tempo indeterminato, di n. 1 unità di personale con il profilo di Primo Ricercatore in prova – II livello professionale dell’Istituto Superiore di Sanità presso il Centro Nazionale per la Ricerca e la Valutazione Preclinica e Clinica dei Farmaci – codice concorso: TI PR FARVA 2026 01.",
-   "figura": "Primo Ricercatore",
-   "ente": "Istituto Superiore di Sanita' - ISS",
-   "descrizione": "TIPRFARVA202601",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3aa75b95a45f401e877de6f9c45e688d",
-   "pubblicazione": "2026-11-01T23:00:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 56,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "primo ricercator"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-41. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-41"
-   ],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
    ]
   },
   {
@@ -905,7 +1111,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -940,7 +1146,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -980,7 +1186,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1018,118 +1224,11 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:696a07a70f0049b7932107933321373d",
-   "media_id": "a4a4b959-4977-4b2b-8f3d-0c2e64fd5d1c",
-   "fonte": "InPA",
-   "titolo": "Procedura selettiva, per titoli e colloquio, per la trasformazione di contratti o assegni di ricerca in rapporto di lavoro a tempo indeterminato, di n. 2 unità di personale per il profilo di Collaboratore tecnico enti di ricerca – VI° livello professionale dell’Istituto Superiore di Sanità. Codice procedura: TI CTER ART12BIS 2026 01",
-   "figura": "Collaboratore Tecnico enti di ricerca",
-   "ente": "Istituto Superiore di Sanita' - ISS",
-   "descrizione": "TICTERART2BIS202601",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=696a07a70f0049b7932107933321373d",
-   "pubblicazione": "2026-11-01T23:00:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 2,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 52,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "assegni di ricerca",
-    "collaboratore tecnico enti di ricerca"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:91c62cff2c924787a1d275d305ca0039",
-   "media_id": "2bc291ac-8f68-4bee-945f-d42302f3f6cd",
-   "fonte": "InPA",
-   "titolo": "Pubblico concorso, per titoli ed esami, per l'assunzione, a tempo indeterminato, di n. 2 unità di personale con il profilo di Tecnologo in prova - III livello professionale dell'Istituto Superiore di Sanità presso l'Organismo notificato",
-   "figura": "Tecnologo",
-   "ente": "Istituto Superiore di Sanita' - ISS",
-   "descrizione": "TI TEC ON 2026 01",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=91c62cff2c924787a1d275d305ca0039",
-   "pubblicazione": "2026-11-01T23:00:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 2,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 48,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "tecnologo",
-    "iii livello"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Biologia"
-   ]
-  },
-  {
-   "id": "inpa:7d4d4c8075244fe580c6dfd5d4c278e8",
-   "media_id": "0fe32b99-7098-4bd6-8a8a-9d179bc66960",
-   "fonte": "InPA",
-   "titolo": "Pubblico concorso, per titoli ed esami, per l’assunzione, a tempo indeterminato, di n. 1 unità di personale con il profilo di Tecnologo in prova – III livello professionale dell’Istituto Superiore di Sanità presso il Servizio tecnico scientifico biologico – codice concorso: TI TEC BIOL 2026 01.",
-   "figura": "Tecnologo",
-   "ente": "Istituto Superiore di Sanita' - ISS",
-   "descrizione": "TI TEC BIOL 2026 01",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d4d4c8075244fe580c6dfd5d4c278e8",
-   "pubblicazione": "2026-11-01T23:00:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 48,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "tecnologo",
-    "iii livello"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-6",
-    "LM-8",
-    "LM-9"
-   ],
-   "titolo_nomi": [
-    "Biologia"
-   ]
   },
   {
    "id": "inpa:ba21a98f1d714433a70616ba8347d812",
@@ -1160,7 +1259,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 8/S, 81/S, LM-13, LM-54, LM-71, LM-8. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1202,7 +1301,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-16, LM-56, LM-77, LM-82, LM-83. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1242,7 +1341,7 @@
     "ict"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1275,7 +1374,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1308,7 +1407,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1341,7 +1440,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1374,7 +1473,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-18, LM-27, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1382,40 +1481,6 @@
     "LM-27",
     "LM-32"
    ],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:797d90a629724a8dac3296eb217a279a",
-   "media_id": "72dcaca3-8a77-404d-9f5c-f0754baae6a3",
-   "fonte": "InPA",
-   "titolo": "INDIZIONE BANDO DI MOBILITA’ VOLONTARIA ESTERNA – PARTE SPECIFICA – PER LA COPERTURA DI N° 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO DI DIRIGENTE DELLA COMUNICAZIONE DA ASSEGNARE ALLA SOSD COMUNICAZIONE E RELAZIONE CON L’UTENZA AFFERENTE ALL’AREA ORGANIZZAZIONE AMMINISTRATIVA DELL’AZIENDA OSPEDALIERA UNIVERSITARIA MEYER IRCCS.",
-   "figura": "DIRIGENTE DELLA COMUNICAZIONE",
-   "ente": "Azienda Ospedaliero Universitaria Meyer di Firenze",
-   "descrizione": "BANDO DI MOBILITA’ VOLONTARIA ESTERNA – PARTE SPECIFICA – PER LA COPERTURA DI N° 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO DI DIRIGENTE DELLA COMUNICAZIONE",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=797d90a629724a8dac3296eb217a279a",
-   "pubblicazione": "2026-10-29T13:00:00Z",
-   "scadenza": "2026-11-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
-   "titolo_classi": [],
    "titolo_nomi": []
   },
   {
@@ -1479,7 +1544,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1515,7 +1580,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1551,7 +1616,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1587,7 +1652,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1629,7 +1694,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1665,7 +1730,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1699,45 +1764,11 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:718045cf54034d9485e04de36113229c",
-   "media_id": "daab1c25-f900-4130-aff1-15aa1710d9a6",
-   "fonte": "InPA",
-   "titolo": "AVVISO PUBBLICO DI RECLUTAMENTO SPECIALE PER L’ASSUNZIONE A TEMPO INDETERMINATO DI 1 UNITA’ DI PERSONALE CON PROFILO DI COLLABORATORE TECNICO PROFESSIONALE DESTINATO AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL’ART. 1, COMMA 6 QUATER, DEL D.L. 144/2026, COSI’ COME CONVERTITO CON LEGGE 174/2026",
-   "figura": "collaboratore tecnico professionale con laurea in scienze ambientali",
-   "ente": "Agenzia Regionale per la protezione ambientale della Toscana",
-   "descrizione": "AVVISO PUBBLICO DI RECLUTAMENTO SPECIALE PER L’ASSUNZIONE A TEMPO INDETERMINATO DI 1 UNITA’ DI PERSONALE CON PROFILO DI COLLABORATORE TECNICO PROFESSIONALE DESTINATO AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL’ART. 1, COMMA 6 QUATER, DEL D.L. 144/2026, COSI’ COME CONVERTITO CON LEGGE 174/2026",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=718045cf54034d9485e04de36113229c",
-   "pubblicazione": "2026-11-15T23:00:00Z",
-   "scadenza": "2026-11-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "COLLOQUIO",
-   "sede": "Toscana (provincia da verificare)",
-   "provincia": null,
-   "km": 69,
-   "ambito": "regione",
-   "punteggio": 30,
-   "tag": [
-    "ai-ml"
-   ],
-   "motivi": [
-    "ai"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Scienze ambientali o di titoli. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Scienze ambientali o di titoli"
-   ]
   },
   {
    "id": "inpa:b64f398168ee472bbbd4fb5a058301ad",
@@ -1765,7 +1796,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1797,7 +1828,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1829,7 +1860,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1861,7 +1892,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1893,9 +1924,41 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:9e120e3f63454c8b8f7312ff97fe2ba7",
+   "media_id": "60f0a4ef-c846-451e-a554-2aa48f15ca23",
+   "fonte": "InPA",
+   "titolo": "Procedura di selezione conferimento di n.1 incarico post-doc (fascia 1), ai sensi dell’art. 22-bis della Legge 30.12.2010, n. 240, della durata di 12 mesi, per le esigenze del Progetto ERC Advanced Grant dal titolo StarDance Cod: 2026INAFINCPOS-OAA-StarDance-008",
+   "figura": "Incarico Post-Doc I° fascia",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "descrizione": "Procedura di selezione pubblica, per titoli e colloquio, per il conferimento di un incarico postdoc (fascia 1) ai sensi dell’art. 22-bis della Legge 30.12.2010, n. 240, della durata di 12 mesi, eventualmente prorogabili/rinnovabili, per le esigenze del Progetto ERC Advanced Grant dal titolo “StarDance: the non-canonical evolution of stars in clusters” , titolo del programma di ricerca: “Connessione tra interazioni stellari, proprietà stellari, e chimica superficiale” Sede di Servizio: O.A. Arcetri",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e120e3f63454c8b8f7312ff97fe2ba7",
+   "pubblicazione": "2026-12-01T08:00:00Z",
+   "scadenza": "2026-12-16T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Firenze",
+   "provincia": "Firenze",
+   "km": 69,
+   "ambito": "provincia",
+   "punteggio": 26,
+   "tag": [
+    "ricerca"
+   ],
+   "motivi": [
+    "post-doc"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
    "titolo_nomi": []
   },
@@ -1927,29 +1990,29 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
   },
   {
-   "id": "inpa:81c64a820b4545ed8eacc87d63689891",
-   "media_id": "8f63508e-7998-47e3-8952-fac20afa3cbd",
+   "id": "inpa:f1aae5ae584742d18c917cd2cee29f8e",
+   "media_id": "4ad8e1aa-7b2e-48b7-a068-4b3d5ec17421",
    "fonte": "InPA",
-   "titolo": "Procedura di selezione pubblica, per titoli ed eventuale colloquio, per il conferimento di n. 1 Incarico post-doc (fascia I, RSN5), ai sensi dell’art. 22-bis della Legge 30 dicembre 2010, n. 240, della durata di 12 mesi, eventualmente prorogabile Cod: 2026INAFINCPOS-OAS-105033224-011",
-   "figura": "Incarico Post-Doc I° fascia",
-   "ente": "Istituto Nazionale di Astrofisica - INAF",
-   "descrizione": "per le esigenze dei progetti CTA, AGILE e altre opportunità per progetti gamma da terra e dallo spazio con titolo del programma di ricerca: \"Sviluppo di Algoritmi per Analisi Dati in Tempo Reale per Progetti di Astrofisica Gamma\". Sede di Servizio: OAS Bologna",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=81c64a820b4545ed8eacc87d63689891",
-   "pubblicazione": "2026-11-15T23:01:00Z",
-   "scadenza": "2026-12-01T22:59:00Z",
+   "titolo": "SELEZIONE PUBB. N. 1 INCAR. POST-DOC,ART. 22ter L.240/2010,TD 36 m,(GSD) 11/PSIC-01, PSIC-01/B – NEUROPSICOLOGIA E NEUROSCIENZE COGNITIVE-DIP. MEDICINA E CHIRURGIA-UNIV. PARMA",
+   "figura": "conferimento di Incarico Post-Doc",
+   "ente": "Universita' degli Studi di Parma",
+   "descrizione": "La percezione e la memoria si basano su molti degli stessi sistemi cerebrali, rendendo difficile stabilire dove finisce l’una e inizia l’altra. Questo confine è reso ancora più complesso dall’elaborazione delle informazioni visive da parte del cervello. Il progetto SteerMEM, finanziato da ERC, mira a spiegare il rapporto tra percezione visiva e memoria nelle scimmie. In particolare, utilizzerà l’elettrofisiologia, la microstimolazione intracorticale e l’IA per esplorare la corteccia inferotemporale e la corteccia peririnale nelle scimmie macaco. Studierà i meccanismi neurali alla base di quest",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1aae5ae584742d18c917cd2cee29f8e",
+   "pubblicazione": "2026-12-01T23:01:00Z",
+   "scadenza": "2026-12-16T22:59:00Z",
    "stato": "Aperto",
    "posti": 1,
    "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Bologna",
-   "provincia": "Bologna",
-   "km": 115,
+   "sede": "Parma",
+   "provincia": "Parma",
+   "km": 121,
    "ambito": "provincia",
    "punteggio": 26,
    "tag": [
@@ -1959,7 +2022,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
