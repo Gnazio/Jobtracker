@@ -1,28 +1,28 @@
 {
- "aggiornato": "2026-12-01T23:32:41+00:00",
+ "aggiornato": "2026-12-03T04:42:00+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 410,
-  "pubblicati": 54,
+  "grezzi": 402,
+  "pubblicati": 55,
   "scartati_distanza": 46,
-  "scartati_profilo": 310,
+  "scartati_profilo": 301,
   "per_fascia": {
-   "alta": 17,
-   "buona": 17,
-   "possibile": 20
+   "alta": 20,
+   "buona": 16,
+   "possibile": 19
   },
   "per_titolo": {
-   "ignoto": 31,
-   "escluso": 13,
-   "ammesso": 10
+   "ignoto": 29,
+   "escluso": 15,
+   "ammesso": 11
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 408,
+   "annunci": 400,
    "nota": null
   },
   {
@@ -71,7 +71,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 43,
+   "giorni_rimasti": 42,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -109,12 +109,57 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
     "L-13",
     "LM-6"
+   ],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:399c14b0267c485d8fbe6e8ba84ec57b",
+   "media_id": "e742f715-a4ae-40c5-ab88-cc5b9b6a6639",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 331.5 RIC IFC",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 331.5 RIC IFC - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello, presso l'Istituto di Fisiologia Clinica, sede di Pisa.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=399c14b0267c485d8fbe6e8ba84ec57b",
+   "pubblicazione": "2026-12-02T17:00:00Z",
+   "scadenza": "2027-01-01T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 96,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr",
+    "istituto di fisiologia clinica"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 29,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
+   "titolo_classi": [
+    "23/S",
+    "26/S",
+    "35/S",
+    "45/S",
+    "LM-18",
+    "LM-21",
+    "LM-32",
+    "LM-40"
    ],
    "titolo_nomi": []
   },
@@ -149,7 +194,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -186,12 +231,142 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
     "68/S",
     "LM-60"
+   ],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:fb7ea3bb24684f68849a0d9a97c26204",
+   "media_id": "df7a0fc9-bf05-4142-bc1f-3d23a72686d6",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 331.7 RIC NANO",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 331.7 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello presso la sede principale di Pisa dell’Istituto Nanoscienze (NANO) del CNR nell’ambito del progetto di ricerca UE SPIN-FERT “Innovative practices, tools and products to boost soil fertility and peat ",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb7ea3bb24684f68849a0d9a97c26204",
+   "pubblicazione": "2026-12-02T17:00:00Z",
+   "scadenza": "2027-01-01T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 29,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "14/S",
+    "LM-13"
+   ],
+   "titolo_nomi": [
+    "Farmacia e farmacia industriale"
+   ]
+  },
+  {
+   "id": "inpa:fb61e10622194a99a247cbf7c61d7da3",
+   "media_id": "c51087cf-978b-4392-8ab5-2cd8a8e17267",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 331.9 RIC NANO",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 331.9 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello presso la sede principale di Pisa dell’Istituto Nanoscienze (NANO) del CNR nell’ambito del progetto di ricerca UE ERCEA NODE “NanOengineering cutting-edge micro-Devices in the far-infrared through ad",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb61e10622194a99a247cbf7c61d7da3",
+   "pubblicazione": "2026-12-02T17:00:00Z",
+   "scadenza": "2027-01-01T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 29,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "20/S",
+    "30/S",
+    "31/S",
+    "32/S",
+    "50/S",
+    "61/S",
+    "LM-17",
+    "LM-27",
+    "LM-28",
+    "LM-29",
+    "LM-44",
+    "LM-53"
+   ],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:d7d6b714e35343e1a562ee57809e1001",
+   "media_id": "67a650e9-6680-41f4-8220-6b7a467b8cb1",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 331.8 RIC NANO",
+   "figura": "Ricercatore III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 331.8 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello, presso l’Istituto Nanoscienze (NANO) del CNR – Sede secondaria di Modena nell’ambito del Progetto UE MaterialsCommons “Federated Digital Infrastructure for European Advanced Materials Research and D",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d7d6b714e35343e1a562ee57809e1001",
+   "pubblicazione": "2026-12-02T17:00:00Z",
+   "scadenza": "2027-01-01T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Modena",
+   "provincia": "Modena",
+   "km": 112,
+   "ambito": "provincia",
+   "punteggio": 78,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "ricercator",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 29,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "20/S",
+    "61/S",
+    "62/S",
+    "LM-17",
+    "LM-53",
+    "LM-54"
    ],
    "titolo_nomi": []
   },
@@ -224,7 +399,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -259,7 +434,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -294,7 +469,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -329,7 +504,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -364,7 +539,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -399,7 +574,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -436,7 +611,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 26,
+   "giorni_rimasti": 25,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -477,7 +652,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -487,94 +662,6 @@
    "titolo_nomi": [
     "Scienze Biologiche",
     "Biotecnologie"
-   ]
-  },
-  {
-   "id": "inpa:fc5ebc88cd1c4ce4b13dcf05c1c39d0f",
-   "media_id": "457791e3-7f8f-4d90-8e96-75cd04a8eef9",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI (E, COMUNQUE, NON OLTRE IL 29/09/2031) (BANDO FIS 3) - PROGETTO “BRAINSTEM REGULATION OF EARLY LIFE STRESS –(BRELS)”, CUP C53C25000970001, CODICE DEL PROGETTO FIS- 2024-05652, FINANZIATO DAL MUR. (26C_COLL_PROF_RIC_FIS_BRELS)",
-   "figura": "Collaboratore Professionale di Ricerca Sanitaria",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ATTRIBUZIONE DI N. 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI (E, COMUNQUE, NON OLTRE IL 29/09/2031), NELL’AMBITO DEL FONDO ITALIANO PER LA SCIENZA 2024-2025 (BANDO FIS 3) - PROGETTO “BRAINSTEM REGULATION OF EARLY LIFE STRESS –(BRELS)”, RESPONSABILE SCIENTIFICO DOTT. STEFANO LUTZU, CUP C53C25000970001, CODICE DEL PROGETTO FIS- 2024-05652, FINANZIATO DAL MINISTERO DELL’UNIVERSITÀ E DELLA RICERCA (MUR). (2",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fc5ebc88cd1c4ce4b13dcf05c1c39d0f",
-   "pubblicazione": "2026-11-02T15:45:00Z",
-   "scadenza": "2026-12-02T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 76,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "ricerca sanitaria",
-    "irccs",
-    "azienda ospedalier",
-    "collaboratore professionale di ricerca"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche. Da verificare nel PDF.",
-   "titolo_classi": [
-    "L-13"
-   ],
-   "titolo_nomi": [
-    "Scienze Biologiche"
-   ]
-  },
-  {
-   "id": "inpa:9bd60afe64d54f89b73ff54f40e79581",
-   "media_id": "79b2dee7-b008-4bc0-944c-53f460dfdb20",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO PER 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI, BANDO FIS 3 - PROGETTO “BRAIN BORDER IMMUNITY IN AUTISM SPECTRUM DISORDER: ROLE OF MOTHER-TO-OFFSPRING AUTOIMMUNE CELL TRASFER (BRBORDASD)”, CUP C53C25000980001, CODICE DEL PROGETTO FIS- 2024-02571, FINANZIATO DAL MUR. (26C_COLL_PROF_RIC_FIS_BRAIN)",
-   "figura": "Collaboratore Professionale di Ricerca Sanitaria",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ATTRIBUZIONE DI N. 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI, (E, COMUNQUE, NON OLTRE IL 29/09/2031), NELL’AMBITO DEL FONDO ITALIANO PER LA SCIENZA 2024-2025 (BANDO FIS 3) - PROGETTO “BRAIN BORDER IMMUNITY IN AUTISM SPECTRUM DISORDER: ROLE OF MOTHER-TO-OFFSPRING AUTOIMMUNE CELL TRASFER (BRBORDASD)”, CUP C53C25000980001, CODICE DEL PROGETTO FIS- 2024-02571, FINANZIATO DAL MINISTERO DELL’UNIVERSITÀ E DELL",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9bd60afe64d54f89b73ff54f40e79581",
-   "pubblicazione": "2026-11-02T15:40:00Z",
-   "scadenza": "2026-12-02T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 76,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "ricerca sanitaria",
-    "irccs",
-    "azienda ospedalier",
-    "collaboratore professionale di ricerca"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Titoli richiesti: Biotecnologie; Scienze Biologiche; Scienze e Tecnologie Farmaceutiche; Scienze e Tecnologie Chimiche. Ingegneria biomedica non c'e'.",
-   "titolo_classi": [
-    "L-13",
-    "L-2",
-    "L-27",
-    "L-29"
-   ],
-   "titolo_nomi": [
-    "Biotecnologie",
-    "Scienze Biologiche",
-    "Scienze e Tecnologie Farmaceutiche",
-    "Scienze e Tecnologie Chimiche"
    ]
   },
   {
@@ -606,7 +693,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -641,13 +728,55 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Statistiche. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Scienze Statistiche"
    ]
+  },
+  {
+   "id": "inpa:888383fdf04c4ce5837c70bd79c6c99b",
+   "media_id": "cd4c24af-dde9-45d7-84cd-34b3ef8a65f8",
+   "fonte": "InPA",
+   "titolo": "BANDO CNR N. 331.16 TEC ISTI",
+   "figura": "Tecnologo III livello professionale",
+   "ente": "Consiglio Nazionale delle Ricerche - CNR",
+   "descrizione": "BANDO CNR N. 331.16 TEC ISTI - Selezione per titoli e colloquio ai sensi dell’art. 8 del “Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato”, per l’assunzione, ai sensi dell’art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di 1 unità di personale con profilo professionale di Tecnologo III livello, presso l’Istituto di Scienza e Tecnologie dell’Informazione “A. Faedo” del CNR (Pisa).",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=888383fdf04c4ce5837c70bd79c6c99b",
+   "pubblicazione": "2026-12-02T17:00:00Z",
+   "scadenza": "2027-01-01T17:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 70,
+   "tag": [
+    "ricerca",
+    "ente-ricerca"
+   ],
+   "motivi": [
+    "tecnologo",
+    "iii livello",
+    "cnr"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 29,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "13/S",
+    "23/S",
+    "35/S",
+    "LM-18",
+    "LM-19",
+    "LM-32"
+   ],
+   "titolo_nomi": []
   },
   {
    "id": "inpa:db5986409f2e434b9f95bdd5b39395cc",
@@ -678,7 +807,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -714,7 +843,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -758,7 +887,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -806,7 +935,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -846,7 +975,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Chimiche; Farmacia e Farmacia Industriale. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -887,7 +1016,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: BIOLOGIA. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -924,7 +1053,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -959,7 +1088,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -992,7 +1121,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche o titoli considerati. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1027,7 +1156,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1067,7 +1196,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17, LM-41, LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1111,7 +1240,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1146,7 +1275,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1186,7 +1315,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1224,7 +1353,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1259,7 +1388,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 8/S, 81/S, LM-13, LM-54, LM-71, LM-8. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1271,45 +1400,6 @@
     "LM-54",
     "LM-71",
     "LM-8"
-   ],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:2d00c31f860e47928a91c04a9f16af78",
-   "media_id": "ca385332-43e8-42d1-8512-80b8193a2677",
-   "fonte": "InPA",
-   "titolo": "BANDO PER IL RECLUTAMENTO DI N. 20, ELEVABILI A 40, TIROCINANTI CON ORIENTAMENTO ECONOMICO-FINANZIARIO-STATISTICO",
-   "figura": "Tirocinio extracurriculare con orientamento economico-finanziario-statistico",
-   "ente": "Corte dei Conti",
-   "descrizione": "BANDO PER IL RECLUTAMENTO DI N. 20 TIROCINANTI, ELEVABILI A 40, CON ORIENTAMENTO ECONOMICO-FINANZIARIO-STATISTICO, AI FINI DELLO SVOLGIMENTO DI UN PERIODO DI FORMAZIONE TEORICO-PRATICA (TIROCINIO EXTRACURRICULARE) PRESSO GLI UFFICI E LE SEZIONI DI CONTROLLO CENTRALI E TERRITORIALI DELLA CORTE DEI CONTI.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2d00c31f860e47928a91c04a9f16af78",
-   "pubblicazione": "2026-11-02T08:00:00Z",
-   "scadenza": "2026-12-02T15:30:00Z",
-   "stato": "Aperto",
-   "posti": 20,
-   "procedura": "TITOLI",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 46,
-   "tag": [
-    "ai-ml"
-   ],
-   "motivi": [
-    "ai",
-    "statistic"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-16, LM-56, LM-77, LM-82, LM-83. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-16",
-    "LM-56",
-    "LM-77",
-    "LM-82",
-    "LM-83"
    ],
    "titolo_nomi": []
   },
@@ -1341,7 +1431,7 @@
     "ict"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1374,7 +1464,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1407,7 +1497,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1440,7 +1530,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1473,7 +1563,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-18, LM-27, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1544,7 +1634,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1580,7 +1670,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1616,7 +1706,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1652,7 +1742,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1694,7 +1784,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1730,7 +1820,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1764,7 +1854,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1796,7 +1886,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1828,7 +1918,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1860,7 +1950,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1892,39 +1982,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:39e4f91df7434ddea892a76135c52382",
-   "media_id": "32de646e-9066-4f38-8389-1b5af1547fa5",
-   "fonte": "InPA",
-   "titolo": "Procedura Selettiva Pubblica per l’individuazione di esperto esterno Oboista, destinatario di contratto di collaborazione per supporto lezioni AFAM035 - Musica d’Insieme per Strumenti a Fiato",
-   "figura": "Espero esterno Oboista",
-   "ente": "Conservatorio Statale di Musica Paganini di Genova",
-   "descrizione": "Procedura selettiva pubblica per titoli e prove finalizzata all’individuazione di un esperto con il quale stipulare contratti di prestazione d’opera per la seguente area di attività dell’Istituto: collaborazione, nel ruolo di Oboista, per supporto alle lezioni, agli esami, ai saggi e alle altre attività didattiche della Classe di AFAM035 - Musica d’Insieme per Strumenti a Fiato ex COMI/04, insieme agli Studenti iscritti al Conservatorio di Musica Genova",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=39e4f91df7434ddea892a76135c52382",
-   "pubblicazione": "2026-11-17T07:00:00Z",
-   "scadenza": "2026-12-02T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 30,
-   "tag": [
-    "ai-ml"
-   ],
-   "motivi": [
-    "ai"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1956,7 +2014,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1990,7 +2048,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2022,7 +2080,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],

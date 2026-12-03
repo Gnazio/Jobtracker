@@ -2593,5 +2593,101 @@
   "dottorato_affine": false,
   "caratteri": 55518,
   "letto_il": "2026-12-01"
+ },
+ "e742f715-a4ae-40c5-ab88-cc5b9b6a6639": {
+  "classi": [
+   "23/S",
+   "26/S",
+   "35/S",
+   "45/S",
+   "LM-18",
+   "LM-21",
+   "LM-32",
+   "LM-40"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 37467,
+  "letto_il": "2026-12-03"
+ },
+ "df7a0fc9-bf05-4142-bc1f-3d23a72686d6": {
+  "classi": [
+   "14/S",
+   "LM-13"
+  ],
+  "nomi": [
+   "Farmacia e farmacia industriale"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": true,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 39593,
+  "letto_il": "2026-12-03"
+ },
+ "c51087cf-978b-4392-8ab5-2cd8a8e17267": {
+  "classi": [
+   "20/S",
+   "30/S",
+   "31/S",
+   "32/S",
+   "50/S",
+   "61/S",
+   "LM-17",
+   "LM-27",
+   "LM-28",
+   "LM-29",
+   "LM-44",
+   "LM-53"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 39078,
+  "letto_il": "2026-12-03"
+ },
+ "67a650e9-6680-41f4-8220-6b7a467b8cb1": {
+  "classi": [
+   "20/S",
+   "61/S",
+   "62/S",
+   "LM-17",
+   "LM-53",
+   "LM-54"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": true,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 39688,
+  "letto_il": "2026-12-03"
+ },
+ "cd4c24af-dde9-45d7-84cd-34b3ef8a65f8": {
+  "classi": [
+   "13/S",
+   "23/S",
+   "35/S",
+   "LM-18",
+   "LM-19",
+   "LM-32"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": true,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 37524,
+  "letto_il": "2026-12-03"
  }
 }
