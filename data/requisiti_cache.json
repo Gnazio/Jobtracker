@@ -2689,5 +2689,53 @@
   "dottorato_affine": false,
   "caratteri": 37524,
   "letto_il": "2026-12-03"
+ },
+ "59c1a965-be5e-4666-a3c6-d3c19e4fca33": {
+  "classi": [],
+  "nomi": [
+   "Ingegneria o Architettura"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 34377,
+  "letto_il": "2026-12-04"
+ },
+ "c5424dca-ee6a-4c36-b302-51c984931573": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 40978,
+  "letto_il": "2026-12-04"
+ },
+ "838f6eb0-82a3-4ec8-9332-ef1c0653b09e": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 30196,
+  "letto_il": "2026-12-04"
+ },
+ "6407f331-48e2-4454-b96a-58398390cdd5": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43430,
+  "letto_il": "2026-12-04"
  }
 }

@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-03T04:42:00+00:00",
+ "aggiornato": "2026-12-04T05:48:37+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 402,
-  "pubblicati": 55,
-  "scartati_distanza": 46,
-  "scartati_profilo": 301,
+  "grezzi": 414,
+  "pubblicati": 60,
+  "scartati_distanza": 49,
+  "scartati_profilo": 305,
   "per_fascia": {
    "alta": 20,
-   "buona": 16,
-   "possibile": 19
+   "buona": 19,
+   "possibile": 21
   },
   "per_titolo": {
-   "ignoto": 29,
-   "escluso": 15,
+   "ignoto": 33,
+   "escluso": 16,
    "ammesso": 11
   }
  },
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 400,
+   "annunci": 412,
    "nota": null
   },
   {
@@ -71,7 +71,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 42,
+   "giorni_rimasti": 41,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -109,7 +109,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -148,7 +148,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -194,7 +194,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -231,7 +231,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -269,7 +269,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -309,7 +309,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -357,7 +357,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -399,7 +399,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -434,7 +434,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -469,7 +469,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -504,7 +504,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -539,7 +539,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -574,7 +574,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -611,7 +611,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 25,
+   "giorni_rimasti": 24,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -652,7 +652,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -693,7 +693,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -728,7 +728,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Statistiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -765,7 +765,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -807,7 +807,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -843,7 +843,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -887,7 +887,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -901,6 +901,43 @@
     "Biotecnologie Mediche",
     "Biotecnologie Industriali",
     "Chimica e Tecnologia Farmaceutiche"
+   ]
+  },
+  {
+   "id": "inpa:924dc399b9d5433ab7b97f1dd7907fe2",
+   "media_id": "59c1a965-be5e-4666-a3c6-d3c19e4fca33",
+   "fonte": "InPA",
+   "titolo": "Università di Pisa - Selezione pubblica per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area delle Elevate Professionalità, settore tecnico-informatico, presso la Direzione Edilizia, con riserva ai militari",
+   "figura": "Area delle Elevate Professionalità - settore tecnico-informatico",
+   "ente": "Universita' di Pisa",
+   "descrizione": "Selezione pubblica per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area delle Elevate Professionalità, settore tecnico-informatico, presso la Direzione Edilizia, con riserva ai militari. Le domande di ammissione alla selezione devono essere presentate esclusivamente tramite la piattaforma PICA https://pica.cineca.it/unipi/",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=924dc399b9d5433ab7b97f1dd7907fe2",
+   "pubblicazione": "2026-12-03T08:00:00Z",
+   "scadenza": "2026-12-30T12:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 64,
+   "tag": [
+    "ente-ricerca",
+    "ai-ml"
+   ],
+   "motivi": [
+    "università di pisa",
+    "cineca.",
+    "ai"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 26,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Ingegneria o Architettura"
    ]
   },
   {
@@ -935,7 +972,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -975,7 +1012,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Chimiche; Farmacia e Farmacia Industriale. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -1016,7 +1053,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: BIOLOGIA. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1053,7 +1090,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1088,7 +1125,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1121,7 +1158,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Biologiche o titoli considerati. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1156,7 +1193,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1196,7 +1233,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17, LM-41, LM-6, LM-7, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1240,7 +1277,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1275,7 +1312,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1284,6 +1321,42 @@
    "titolo_nomi": [
     "SCIENZE STATISTICHE"
    ]
+  },
+  {
+   "id": "inpa:9e8879b3de7b4b8384504b1b3feb3b89",
+   "media_id": "c5424dca-ee6a-4c36-b302-51c984931573",
+   "fonte": "InPA",
+   "titolo": "Azienda Ospedaliera Metropolitana (AOM) - Pubblica selezione, per titoli e colloquio, per n.1 borsa di studio, di 9 mesi, per collaborare al progetto di ricerca denominato \"Competenze, Accomodamenti, Riabilitazione vocazionale, Equità per il Lavoro -- C.A.R.E. - WORK. Dal Progetto di Vita a/la Presa in Carico Lavorativa: Percorsi e Strategie per l'inclusione delle Persone con Disabilità nella Sclerosi Multipla\" - BRIC INAIL 2025 ID 29 - 001993\" (GA334) presso l'U.O. Clinica Neurologica.",
+   "figura": "Borsa di studio",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio, della durata di 9 mesi, per collaborare al progetto di ricerca denominato \"Competenze, Accomodamenti, Riabilitazione vocazionale, Equità per il Lavoro -- C.A.R.E. - WORK. Dal Progetto di Vita a/la Presa in Carico Lavorativa: Percorsi e Strategie per l'inclusione delle Persone con Disabilità nella Sclerosi Multipla\" - BRIC INAIL 2025 ID 29 - 001993\" (GA334) da svolgersi presso l'U.O. Clinica Neurologica.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e8879b3de7b4b8384504b1b3feb3b89",
+   "pubblicazione": "2026-12-03T15:25:00Z",
+   "scadenza": "2026-12-22T23:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 52,
+   "tag": [
+    "ricerca",
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "borsa di studio",
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 18,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
   },
   {
    "id": "inpa:4f60c548bdaa4fb3901479e958f4e839",
@@ -1315,7 +1388,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1353,7 +1426,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1388,7 +1461,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 8/S, 81/S, LM-13, LM-54, LM-71, LM-8. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1431,7 +1504,41 @@
     "ict"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:e3e1ee4c3fa947f88f2bbba22f0322a3",
+   "media_id": "838f6eb0-82a3-4ec8-9332-ef1c0653b09e",
+   "fonte": "InPA",
+   "titolo": "Avviso 0782/2026 per la selezione di n. 1 risorsa (oltre 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “INSIEME ABRUZZO - Integrazione Sociosanitaria Intelligente ed Efficace per il Miglioramento dell'Equità - Hub delle competenze per il rafforzamento strutturale FSC 21-27” di cui alla Convenzione del 25/11/2025 stipulata tra Regione Abruzzo e il Formez PA - RA 25057Ro 56 - CUP C91C24000740001",
+   "figura": "Esperto in valutazione di programmi e progetti finanziati con risorse europee, nazionali o regionali, con particolare riferimento ai settori sociale e sociosanitario con esperienza minima di 10 anni.",
+   "ente": "Formez PA - Centro Servizi Assistenza Studi e Formazione per L'Ammodernamento Delle P.A. - Direzione Risorse Umane Organizzazione e Performance",
+   "descrizione": "AVVISO N.2026/0782 Avviso per la selezione di n. 1 risorsa (oltre 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “INSIEME ABRUZZO - Integrazione Sociosanitaria Intelligente ed Efficace per il Miglioramento dell'Equità - Hub delle competenze per il rafforzamento strutturale FSC 21-27” di cui alla Convenzione del 25/11/2025 stipulata tra Regione Abruzzo e il Formez PA - RA 25057Ro 56 - CUP C91C24000740001 Il Formez PA – Centro Servizi, assistenza, studi e formazione per l’ammodernamento delle P.A. (di seguito denominato Formez PA) seleziona, nell’ambito del Proget",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e3e1ee4c3fa947f88f2bbba22f0322a3",
+   "pubblicazione": "2026-12-03T23:00:00Z",
+   "scadenza": "2026-12-10T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Nazionale",
+   "provincia": null,
+   "km": null,
+   "ambito": "nazionale",
+   "punteggio": 40,
+   "tag": [
+    "ai-ml",
+    "requisiti"
+   ],
+   "motivi": [
+    "ai",
+    "laurea magistrale"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1464,7 +1571,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1497,7 +1604,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1530,47 +1637,10 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:bcd98205bb2c4d6f80141577f34902f3",
-   "media_id": "52355ff6-3834-4a17-8eb2-49e0a2b0c8ea",
-   "fonte": "InPA",
-   "titolo": "Università di Pisa - Selezione pubblica per n. 1 unità di personale da inquadrare nell’Area delle Elevate Professionalità settore tecnico-informatico per le esigenze della Direzione Infrastrutture Digitali",
-   "figura": "Area delle Elevate Professionalità- Settore tecnico-informatico",
-   "ente": "Universita' di Pisa",
-   "descrizione": "Selezione pubblica per n. 1 unità di personale da inquadrare nell’Area delle Elevate Professionalità settore tecnico-informatico per le esigenze della Direzione Infrastrutture Digitali Le domande di ammissione alla selezione devono essere presentate esclusivamente tramite la piattaforma PICA https://pica.cineca.it/unipi/",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bcd98205bb2c4d6f80141577f34902f3",
-   "pubblicazione": "2026-11-03T08:00:00Z",
-   "scadenza": "2026-12-03T12:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "ESAMI",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 34,
-   "tag": [
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "università di pisa",
-    "cineca."
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-18, LM-27, LM-32. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-18",
-    "LM-27",
-    "LM-32"
-   ],
    "titolo_nomi": []
   },
   {
@@ -1607,6 +1677,118 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:66cf1af937964a1aa557f7bed3ce1fe7",
+   "media_id": "38b592cf-246e-4ef6-a399-43f1014f279f",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per i n. 1 incarico libero-professionale, della durata di 4 mesi, per collaborare al Progetto FISM 2022/R-Multi/034 \"Impatto tDCS anodica e realtà virtuale nei pazienti con SM e deficit cognitivo: doppio cieco prospettico randomizzato e controllato\" da svolgersi presso l'U.O. Clinica di Neuroriabilitazione. RIAPERTURA TERMINI",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 4 mesi, per collaborare al Progetto FISM 2022/R–Multi/034 “Impatto tDCS anodica e realtà virtuale nei pazienti con SM e deficit cognitivo: doppio cieco prospettico randomizzato e controllato” (N320A) da svolgersi presso l’U.O. Clinica di Neuroriabilitazione",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=66cf1af937964a1aa557f7bed3ce1fe7",
+   "pubblicazione": "2026-12-03T16:15:00Z",
+   "scadenza": "2026-12-23T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-6"
+   ],
+   "titolo_nomi": [
+    "Biologia"
+   ]
+  },
+  {
+   "id": "inpa:b6d1ce27251d42299e26bfdd256cbb2e",
+   "media_id": "6407f331-48e2-4454-b96a-58398390cdd5",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-prof., di 12 mesi, per collaborare al progetto \"Collaborazione e supporto alla gestione clinica dei pazienti reclutati negli studi clinici inerenti le patologie oncologiche del tratto gastro enterico attivi presso la Clinica di Medicina Interna a indirizzo Oncologico\" (BA507) presso l'U.O. Clinica di Medicina Interna a Indirizzo Oncologico.",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Collaborazione e supporto alla gestione clinica dei pazienti reclutati negli studi clinici inerenti le patologie oncologiche del tratto gastro enterico attivi presso la Clinica di Medicina Interna a indirizzo Oncologico\" (BA507) da svolgersi presso l'U.O. Clinica di Medicina Interna a Indirizzo Oncologico.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b6d1ce27251d42299e26bfdd256cbb2e",
+   "pubblicazione": "2026-12-03T15:05:00Z",
+   "scadenza": "2026-12-23T15:03:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia"
+   ]
+  },
+  {
+   "id": "inpa:adb4c666e5c84b2cbc73abb46f7fa5d2",
+   "media_id": "c6c9d7a9-f0c5-4d3c-af4a-129caeb965d3",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) Avviso pubblico di proc. comparativa, per 1 incarico libero-prof., della durata di 24mesi, per collaborare al progetto\"TROMBI-NANO-ICTUS - Studio ex vivo di sistemi nanoparticellari per il veicolamento di agenti trombolitici su trombi prelevati nel corso di procedure angiografiche in pazienti con ictus ischemico acuto da occlusione dei grossi vasi\" (FA377) da svolgersi presso l'U.O. Neurologia. RIAPERTURA TERMINI (codice selezione 26LP_NEUROLOGIA_ICTUS_24)",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 24 mesi, per collaborare al progetto “ TROMBI-NANO-ICTUS - Studio ex vivo di sistemi nanoparticellari per il veicolamento di agenti trombolitici su trombi prelevati nel corso di procedure angiografiche in pazienti con ictus ischemico acuto da occlusione dei grossi vasi” (FA377) da svolgersi presso l’U.O. Neurologia.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=adb4c666e5c84b2cbc73abb46f7fa5d2",
+   "pubblicazione": "2026-12-03T13:22:00Z",
+   "scadenza": "2026-12-23T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-6"
+   ],
+   "titolo_nomi": [
+    "Biologia"
+   ]
+  },
+  {
    "id": "inpa:9f9b0f1523954be593cfe9ea8cfc9984",
    "media_id": "a1124078-d1e1-406c-a44c-4bce47497b3e",
    "fonte": "InPA",
@@ -1634,7 +1816,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1670,7 +1852,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1706,7 +1888,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1742,7 +1924,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1784,7 +1966,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1820,7 +2002,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1854,7 +2036,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1886,7 +2068,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1918,7 +2100,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1950,7 +2132,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1982,7 +2164,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2014,7 +2196,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -2048,7 +2230,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2080,7 +2262,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
