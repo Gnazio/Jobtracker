@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-09T18:45:43+00:00",
+ "aggiornato": "2026-12-10T20:40:12+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 386,
+  "grezzi": 370,
   "pubblicati": 52,
-  "scartati_distanza": 50,
-  "scartati_profilo": 284,
+  "scartati_distanza": 51,
+  "scartati_profilo": 267,
   "per_fascia": {
    "alta": 21,
-   "buona": 11,
-   "possibile": 20
+   "buona": 9,
+   "possibile": 22
   },
   "per_titolo": {
-   "ignoto": 27,
-   "escluso": 14,
+   "ignoto": 28,
+   "escluso": 13,
    "ammesso": 11
   }
  },
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 385,
+   "annunci": 369,
    "nota": null
   },
   {
@@ -70,7 +70,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -109,7 +109,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 36,
+   "giorni_rimasti": 35,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -147,7 +147,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -186,7 +186,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -232,7 +232,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -269,7 +269,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -307,7 +307,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -347,7 +347,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -395,7 +395,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -437,7 +437,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 24,
+   "giorni_rimasti": 23,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -520,7 +520,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -555,7 +555,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -590,7 +590,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -625,7 +625,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -660,7 +660,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -695,7 +695,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -732,7 +732,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -773,7 +773,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -814,7 +814,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -849,7 +849,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -891,7 +891,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -927,7 +927,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -971,7 +971,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1016,7 +1016,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1056,93 +1056,12 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Biologia"
-   ]
-  },
-  {
-   "id": "inpa:ff458a92889a44eab6dd672068e2340d",
-   "media_id": "900e0ee0-708f-49e1-b18f-4245215aaa9c",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Pubblica selezione, per titoli e colloquio, per n. 1 borsa di studio per candidato in possesso di laurea magistrale in Chimica oppure in Farmacia oppure in Chimica e Tecnologia Farmaceutiche, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare.",
-   "figura": "Borsa di studio",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio per candidato in possesso di laurea magistrale in Chimica oppure in Farmacia oppure in Chimica e Tecnologia Farmaceutiche, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ff458a92889a44eab6dd672068e2340d",
-   "pubblicazione": "2026-11-19T16:49:00Z",
-   "scadenza": "2026-12-09T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 62,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita",
-    "requisiti"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "azienda ospedalier",
-    "laurea magistrale"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Titoli richiesti: Scienze Chimiche; Farmacia e Farmacia Industriale. Ingegneria biomedica non c'e'.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Scienze Chimiche",
-    "Farmacia e Farmacia Industriale"
-   ]
-  },
-  {
-   "id": "inpa:da0fec01bdb74bb18dc39a7efbc31968",
-   "media_id": "051bbe27-914a-4fe8-9dc7-8ebc7530eb75",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio per candidato in possesso del diploma di laurea magistrale in Biologia, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare. (Codice Selezione: 26B_DISCOVERY_BIOLOGO_DEEPER)",
-   "figura": "Borsa di studio",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio per candidato in possesso del diploma di laurea magistrale in Biologia, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=da0fec01bdb74bb18dc39a7efbc31968",
-   "pubblicazione": "2026-11-19T16:33:00Z",
-   "scadenza": "2026-12-09T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 62,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita",
-    "requisiti"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "azienda ospedalier",
-    "laurea magistrale"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: BIOLOGIA. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "BIOLOGIA"
    ]
   },
   {
@@ -1174,7 +1093,7 @@
     "cineca."
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1210,7 +1129,7 @@
     "statistic"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1250,7 +1169,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1286,7 +1205,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1322,7 +1241,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1355,7 +1274,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1388,7 +1307,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1421,7 +1340,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1461,6 +1380,114 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:652825231408412095d2b5fb3ba1d65a",
+   "media_id": "dea0dd9e-98fd-46ce-b0d1-47e71a50d97f",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di proc. comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-prof., della durata di 6 mesi, per collaborare al progetto \"Ottimizzazione del trattamento dermochirurgico dei tumori cutanei mediante integrazione delle tecniche chirurgiche e ricostruttive con la valutazione clinico-dermoscopica, la tomografia a coerenza ottica confocale line-field e l'esame istologico\" (GA904) presso l'U.O. Cl. Dermatologica.",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 6 mesi, per collaborare al progetto \"Ottimizzazione del trattamento dermochirurgico dei tumori cutanei mediante integrazione delle tecniche chirurgiche e ricostruttive con la valutazione clinico-dermoscopica, la tomografia a coerenza ottica confocale line-field e l'esame istologico\" (GA904) da svolgersi presso l'U.O. Clinica Dermatologica.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=652825231408412095d2b5fb3ba1d65a",
+   "pubblicazione": "2026-12-10T15:07:00Z",
+   "scadenza": "2026-12-30T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 20,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia"
+   ]
+  },
+  {
+   "id": "inpa:810e18ecbfa14423a2c588b06034bbbd",
+   "media_id": "603ece2e-f08d-42e2-949f-b4186d0bdf94",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 2 incarichi libero-professionali, della durata di 24 mesi, per collaborare al progetto \"A Study of Atezolizumab Plus Cobimetinib and Vemurafenib in Previously Untreated Advanced BRAFv600 Mutation-Positive Patients with metastatic or unresectable locally advanced melanoma\"(D593B) da svolgersi presso l'U.O. Clinica Otorinolaringoiatrica.",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 2 incarichi libero-professionali, della durata di 24 mesi, per collaborare al progetto \"A Study of Atezolizumab Plus Cobimetinib and Vemurafenib in Previously Untreated Advanced BRAFv600 Mutation-Positive Patients with metastatic or unresectable locally advanced melanoma\"(D593B) da svolgersi presso l'U.O. Clinica Otorinolaringoiatrica.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=810e18ecbfa14423a2c588b06034bbbd",
+   "pubblicazione": "2026-12-10T14:53:00Z",
+   "scadenza": "2026-12-30T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 2,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 20,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia"
+   ]
+  },
+  {
+   "id": "inpa:42626e7350bd4bcd9fcbb4bdf90da08e",
+   "media_id": "da002d54-6e8d-4906-9a1e-0bf49c94cbee",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Assistenza Integrata a pazienti affetti da neoplasie del distretto toraco- polmonare, con particolare riferimento a trials clinici e attività di ricerca\" (GA904) da svolgersi presso l'U.O. Clinica di Oncologia Medica.",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Assistenza Integrata a pazienti affetti da neoplasie del distretto toraco- polmonare, con particolare riferimento a trials clinici e attività di ricerca\" (GA904) da svolgersi presso l'U.O. Clinica di Oncologia Medica.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42626e7350bd4bcd9fcbb4bdf90da08e",
+   "pubblicazione": "2026-12-10T14:40:00Z",
+   "scadenza": "2026-12-30T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 20,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia"
+   ]
+  },
+  {
    "id": "inpa:66cf1af937964a1aa557f7bed3ce1fe7",
    "media_id": "38b592cf-246e-4ef6-a399-43f1014f279f",
    "fonte": "InPA",
@@ -1488,7 +1515,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1526,7 +1553,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1562,7 +1589,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1600,7 +1627,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1636,7 +1663,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1672,7 +1699,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1708,7 +1735,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1720,42 +1747,6 @@
    ],
    "titolo_nomi": [
     "Matematica"
-   ]
-  },
-  {
-   "id": "inpa:60693e9109e54971a33eaea01675598b",
-   "media_id": "b244054d-4790-4fc4-946e-ec8db6f26b59",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) -Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 6 mesi, per collaborare al progetto \"CARE-2025-9902848981 Discovery and preclinical development of 18F-labeled PET Ligands for selective targeting of brain estrogen receptors\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare.",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 6 mesi, per collaborare al progetto \"CARE-2025-9902848981 Discovery and preclinical development of 18F-labeled PET Ligands for selective targeting of brain estrogen receptors\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=60693e9109e54971a33eaea01675598b",
-   "pubblicazione": "2026-11-19T16:59:00Z",
-   "scadenza": "2026-12-09T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
    ]
   },
   {
@@ -1786,7 +1777,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1820,7 +1811,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1852,7 +1843,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1884,7 +1875,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1918,7 +1909,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1949,7 +1940,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1983,7 +1974,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2015,7 +2006,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],

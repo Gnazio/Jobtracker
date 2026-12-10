@@ -2796,5 +2796,44 @@
   "dottorato_affine": false,
   "caratteri": 38202,
   "letto_il": "2026-12-05"
+ },
+ "dea0dd9e-98fd-46ce-b0d1-47e71a50d97f": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43931,
+  "letto_il": "2026-12-10"
+ },
+ "603ece2e-f08d-42e2-949f-b4186d0bdf94": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43290,
+  "letto_il": "2026-12-10"
+ },
+ "da002d54-6e8d-4906-9a1e-0bf49c94cbee": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43311,
+  "letto_il": "2026-12-10"
  }
 }
