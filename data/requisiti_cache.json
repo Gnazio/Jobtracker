@@ -2835,5 +2835,48 @@
   "dottorato_affine": false,
   "caratteri": 43311,
   "letto_il": "2026-12-10"
+ },
+ "2cca59d4-2525-4f46-a777-3ae352a80b64": {
+  "classi": [
+   "LM-17",
+   "LM-18",
+   "LM-21",
+   "LM-32",
+   "LM-40",
+   "LM-82"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41478,
+  "letto_il": "2026-12-11"
+ },
+ "a0e68f28-caf2-476d-9f9e-beaef804d70c": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": true,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 63057,
+  "letto_il": "2026-12-11"
+ },
+ "29457fd8-c90d-4261-83b4-e121339a315b": {
+  "classi": [],
+  "nomi": [
+   "Fisioterapia",
+   "professioni sanitarie della riabilitazione"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 42946,
+  "letto_il": "2026-12-11"
  }
 }
