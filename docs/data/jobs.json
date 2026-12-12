@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-11T21:46:59+00:00",
+ "aggiornato": "2026-12-12T20:29:58+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 364,
-  "pubblicati": 51,
-  "scartati_distanza": 50,
-  "scartati_profilo": 263,
+  "grezzi": 353,
+  "pubblicati": 49,
+  "scartati_distanza": 46,
+  "scartati_profilo": 258,
   "per_fascia": {
    "alta": 21,
-   "buona": 10,
+   "buona": 8,
    "possibile": 20
   },
   "per_titolo": {
-   "ignoto": 25,
-   "escluso": 14,
+   "ignoto": 24,
+   "escluso": 13,
    "ammesso": 12
   }
  },
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 362,
+   "annunci": 351,
    "nota": null
   },
   {
@@ -70,7 +70,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -109,7 +109,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 34,
+   "giorni_rimasti": 33,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -147,7 +147,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -186,7 +186,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -232,7 +232,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -269,7 +269,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -307,7 +307,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -347,7 +347,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -395,7 +395,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -437,7 +437,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -520,7 +520,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -555,7 +555,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -590,7 +590,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -625,7 +625,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -660,7 +660,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -695,7 +695,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -732,7 +732,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -773,7 +773,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
    "titolo_classi": [
@@ -814,7 +814,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -849,7 +849,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -891,7 +891,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -927,7 +927,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -971,7 +971,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1016,52 +1016,12 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Ingegneria o Architettura"
-   ]
-  },
-  {
-   "id": "inpa:826308b924a6422bb8422731fd02b38b",
-   "media_id": "715ea9f6-0873-43cd-a1de-b7f007f6a261",
-   "fonte": "InPA",
-   "titolo": "N° 1 BORSA DI STUDIO PER TITOLARI DI LAUREA MAGISTRALE IN BIOLOGIA (LM 6) O BIOTECNOLOGIE( LM 9) O MEDICINA E CHIRURGIA (LM 41) FINALIZZATA ALLA CONDUZIONE DI ATTIVITA’ DI STUDIO E RICERCA NELL’AMBITO DEL PROGETTO “TITAN – PEDS+: MAPPATURA DEGLI ENDOTIPI PEDIATRICI MEDIANTE CITOFLUORIMETRIA MULTIPARAMETRICA PER STRATEGIE DI MEDICINA PERSONALIZZATA\" DA ASSEGNARE ALLA UOR DI FISIOPATOLOGIA RENALE RICOMPRESA NELLA LINEA DI RICERCA N. 1 DI PEDIATRIA INTERNISTICA E DELL’EMERGENZA DELL’AOU MEYER IRCCS",
-   "figura": "Laureato Magistrale nelle classi di laurea LM 6, LM9, LM41",
-   "ente": "Azienda Ospedaliero Universitaria Meyer di Firenze",
-   "descrizione": "1 BORSA DI STUDIO PER TITOLARI DI LAUREA MAGISTRALE IN BIOLOGIA (LM 6) O IN BIOTECNOLOGIE MEDICHE, VETERINARIE E FARMACEUTICHE ( LM 9) O DI LAUREA MAGISTRALE A CICLO UNICO IN MEDICINA E CHIRURGIA (LM 41) FINALIZZATA ALLA CONDUZIONE DI ATTIVITA’ DI STUDIO E RICERCA NELL’AMBITO DEL PROGETTO “TITAN – PEDS+: MAPPATURA DEGLI ENDOTIPI PEDIATRICI MEDIANTE CITOFLUORIMETRIA MULTIPARAMETRICA PER STRATEGIE DI MEDICINA PERSONALIZZATA\" DA ASSEGNARE ALLA UOR DI FISIOPATOLOGIA RENALE RICOMPRESA NELLA LINEA DI RICERCA N. 1 DI PEDIATRIA INTERNISTICA E DELL’EMERGENZA DELL’AOU MEYER IRCCS.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=826308b924a6422bb8422731fd02b38b",
-   "pubblicazione": "2026-11-21T09:00:00Z",
-   "scadenza": "2026-12-11T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 62,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita",
-    "requisiti"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "aou",
-    "laurea magistrale"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Biologia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Biologia"
    ]
   },
   {
@@ -1100,46 +1060,6 @@
    "titolo_classi": []
   },
   {
-   "id": "inpa:9503322423994477800150aeec9711c7",
-   "media_id": "b683a7ac-902d-40c1-a925-abbcdd6c83c2",
-   "fonte": "InPA",
-   "titolo": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN SCIENZE STATISTICHE PRESSO LA UOC SERVIZIO SPERIMENTAZIONI CLINICHE PEDIATRICHE .",
-   "figura": "STATISTICO",
-   "ente": "Istituto Giannina Gaslini",
-   "descrizione": "BANDO DI PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN SCIENZE STATISTICHE PRESSO LA UOC SERVIZIO SPERIMENTAZIONI CLINICHE PEDIATRICHE",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9503322423994477800150aeec9711c7",
-   "pubblicazione": "2026-11-27T15:00:00Z",
-   "scadenza": "2026-12-12T11:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 54,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "ai-ml"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "statistic"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-82"
-   ],
-   "titolo_nomi": [
-    "SCIENZE STATISTICHE"
-   ]
-  },
-  {
    "id": "inpa:4575dd3c3ee1438fb78ae4bda2fe3e5c",
    "media_id": "2cca59d4-2525-4f46-a777-3ae352a80b64",
    "fonte": "InPA",
@@ -1169,7 +1089,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1212,7 +1132,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1248,7 +1168,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1284,7 +1204,7 @@
     "area dei funzionari ed elevate qualifica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -1317,7 +1237,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1350,7 +1270,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1383,7 +1303,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1450,7 +1370,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Fisioterapia; professioni sanitarie della riabilitazione. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -1487,7 +1407,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1523,7 +1443,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1559,7 +1479,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1595,7 +1515,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1633,7 +1553,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1669,7 +1589,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1707,7 +1627,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1743,7 +1663,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1777,7 +1697,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1809,7 +1729,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1841,7 +1761,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1875,7 +1795,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1906,7 +1826,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1940,7 +1860,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1972,7 +1892,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
