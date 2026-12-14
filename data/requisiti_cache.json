@@ -2878,5 +2878,42 @@
   "dottorato_affine": false,
   "caratteri": 42946,
   "letto_il": "2026-12-11"
+ },
+ "e6c520c6-707e-4c4d-ad65-d7cfc98c29b9": {
+  "classi": [],
+  "nomi": [
+   "Biologia o Scienze Naturali o equivalente"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 58986,
+  "letto_il": "2026-12-14"
+ },
+ "0dceb1a1-867b-42e1-beb3-8e3f19a556c8": {
+  "classi": [],
+  "nomi": [
+   "Scienze Agrarie e Forestali"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 55378,
+  "letto_il": "2026-12-14"
+ },
+ "c4ad60ee-4783-4e4f-8d13-4eb4737ca2af": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 28444,
+  "letto_il": "2026-12-14"
  }
 }
