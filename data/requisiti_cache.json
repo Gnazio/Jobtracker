@@ -2998,5 +2998,33 @@
   "dottorato_affine": false,
   "caratteri": 65668,
   "letto_il": "2026-12-16"
+ },
+ "9f28cbff-92aa-406b-be78-562b1fbd612a": {
+  "classi": [],
+  "nomi": [
+   "Ingegneria informatica o titolo"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 12712,
+  "letto_il": "2026-12-16"
+ },
+ "76e82eb3-c71b-464a-878e-5c202cb4eabd": {
+  "classi": [
+   "LM-6"
+  ],
+  "nomi": [
+   "Biologia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 13192,
+  "letto_il": "2026-12-16"
  }
 }

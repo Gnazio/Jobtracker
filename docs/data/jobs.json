@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-16T00:59:22+00:00",
+ "aggiornato": "2026-12-16T15:52:56+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 359,
-  "pubblicati": 54,
-  "scartati_distanza": 41,
-  "scartati_profilo": 264,
+  "grezzi": 354,
+  "pubblicati": 56,
+  "scartati_distanza": 39,
+  "scartati_profilo": 259,
   "per_fascia": {
-   "alta": 19,
+   "alta": 20,
    "buona": 11,
-   "possibile": 24
+   "possibile": 25
   },
   "per_titolo": {
-   "ignoto": 29,
-   "escluso": 12,
+   "ignoto": 30,
+   "escluso": 13,
    "ammesso": 13
   }
  },
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 356,
+   "annunci": 351,
    "nota": null
   },
   {
@@ -70,7 +70,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -147,7 +147,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -237,6 +237,45 @@
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
    "titolo_nomi": []
+  },
+  {
+   "id": "inpa:e1d3148fd39d49718cfe4d08a83e6df4",
+   "media_id": "9f28cbff-92aa-406b-be78-562b1fbd612a",
+   "fonte": "InPA",
+   "titolo": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO TRIENNALE IN INGEGNERIA INFORMATICA PRESSO LA UOC NEURORADIOLOGIA",
+   "figura": "ingegnere informatico",
+   "ente": "Istituto Giannina Gaslini",
+   "descrizione": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO TRIENNALE IN INGEGNERIA INFORMATICA PRESSO LA UOC NEURORADIOLOGIA",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1d3148fd39d49718cfe4d08a83e6df4",
+   "pubblicazione": "2026-12-16T11:05:00Z",
+   "scadenza": "2026-12-31T11:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 90,
+   "tag": [
+    "ricerca",
+    "ai-ml",
+    "ict"
+   ],
+   "motivi": [
+    "borsa di studio",
+    "artificial intelligence",
+    "statistic",
+    "ingegneria informatic"
+   ],
+   "fascia": "alta",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Ingegneria informatica o titolo. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Ingegneria informatica o titolo"
+   ]
   },
   {
    "id": "inpa:fb7ea3bb24684f68849a0d9a97c26204",
@@ -887,7 +926,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1224,7 +1263,7 @@
     "area dei funzionari ed elevate qualifica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 25,
+   "giorni_rimasti": 24,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -1257,7 +1296,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1290,7 +1329,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1323,7 +1362,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1609,7 +1648,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1753,7 +1792,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1849,7 +1888,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1899,6 +1938,44 @@
    "titolo_nomi": []
   },
   {
+   "id": "inpa:2970317a822a410dbc86d49ee1798918",
+   "media_id": "76e82eb3-c71b-464a-878e-5c202cb4eabd",
+   "fonte": "InPA",
+   "titolo": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN BIOLOGIA (LM-6) PRESSO LA UOC NEUROLOGIA PEDIATRICA E MALATTIE MUSCOLARI",
+   "figura": "Laureato magistrale in biologia",
+   "ente": "Istituto Giannina Gaslini",
+   "descrizione": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN BIOLOGIA (LM-6) PRESSO LA UOC NEUROLOGIA PEDIATRICA E MALATTIE MUSCOLARI",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2970317a822a410dbc86d49ee1798918",
+   "pubblicazione": "2026-12-16T11:07:00Z",
+   "scadenza": "2026-12-31T11:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 30,
+   "tag": [
+    "ricerca",
+    "requisiti"
+   ],
+   "motivi": [
+    "borsa di studio",
+    "laurea magistrale"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-6"
+   ],
+   "titolo_nomi": [
+    "Biologia"
+   ]
+  },
+  {
    "id": "inpa:6425cd406d3d48e7be7153af327c94aa",
    "media_id": "59b1d22d-1a79-4e78-b632-a5451c1dd9d2",
    "fonte": "InPA",
@@ -1924,7 +2001,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1958,7 +2035,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
