@@ -2915,5 +2915,88 @@
   "dottorato_affine": false,
   "caratteri": 28444,
   "letto_il": "2026-12-14"
+ },
+ "e3692943-676d-42bb-9dbc-17a1d73e0f36": {
+  "classi": [
+   "LM-51"
+  ],
+  "nomi": [
+   "Psicologia"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 43479,
+  "letto_il": "2026-12-16"
+ },
+ "40c6e183-2985-40b8-b90c-a6b94dd69ddd": {
+  "classi": [
+   "LM-6",
+   "LM-9"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 48811,
+  "letto_il": "2026-12-16"
+ },
+ "77aa6da1-c501-40d9-9f9a-41a09ad7be63": {
+  "classi": [
+   "10/S",
+   "25/S",
+   "26/S",
+   "27/S",
+   "28/S",
+   "29/S",
+   "3/S",
+   "30/S",
+   "31/S",
+   "32/S",
+   "33/S",
+   "34/S",
+   "35/S",
+   "36/S",
+   "37/S",
+   "38/S",
+   "4/S",
+   "50/S",
+   "54/S",
+   "61/S",
+   "LM-10",
+   "LM-20",
+   "LM-21",
+   "LM-22",
+   "LM-23",
+   "LM-24",
+   "LM-25",
+   "LM-26",
+   "LM-27",
+   "LM-28",
+   "LM-29",
+   "LM-3",
+   "LM-30",
+   "LM-31",
+   "LM-32",
+   "LM-33",
+   "LM-34",
+   "LM-35",
+   "LM-4",
+   "LM-44",
+   "LM-48",
+   "LM-53"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 65668,
+  "letto_il": "2026-12-16"
  }
 }

@@ -1,28 +1,28 @@
 {
- "aggiornato": "2026-12-14T22:03:00+00:00",
+ "aggiornato": "2026-12-16T00:59:22+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 357,
-  "pubblicati": 52,
-  "scartati_distanza": 44,
-  "scartati_profilo": 261,
+  "grezzi": 359,
+  "pubblicati": 54,
+  "scartati_distanza": 41,
+  "scartati_profilo": 264,
   "per_fascia": {
-   "alta": 21,
-   "buona": 10,
-   "possibile": 21
+   "alta": 19,
+   "buona": 11,
+   "possibile": 24
   },
   "per_titolo": {
-   "ignoto": 27,
-   "escluso": 13,
-   "ammesso": 12
+   "ignoto": 29,
+   "escluso": 12,
+   "ammesso": 13
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 355,
+   "annunci": 356,
    "nota": null
   },
   {
@@ -70,7 +70,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -109,7 +109,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 31,
+   "giorni_rimasti": 29,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -147,7 +147,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -186,7 +186,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -232,50 +232,10 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:b877f23b63fb4b54b97861a07c780bf6",
-   "media_id": "370f4717-6091-4a95-9637-6b897dfd286b",
-   "fonte": "InPA",
-   "titolo": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T – CUP D53C25001810007 - e “Implementazione e aggiornamento del quadro conoscitivo di specie e habitat di importanza conservazionistica presenti nel territorio regionale” – CUP B53C250066300020",
-   "figura": "Tecnologo",
-   "ente": "Universita' degli Studi di Firenze",
-   "descrizione": "Selezione pubblica, per titoli ed esami, per n. 1 Tecnologo di I livello, ai sensi dell’art.24-bis della Legge 240/2010, con contratto di lavoro a tempo determinato e pieno, della durata di 18 mesi, da assegnare al Dipartimento di Biologia, nell’ambito degli accordi con la Regione Toscana relativi ai progetti “NATura Network Toscana” - NAT.NE.T – CUP D53C25001810007 - e “Implementazione e aggiornamento del quadro conoscitivo di specie e habitat di importanza conservazionistica presenti nel territorio regionale” – CUP B53C250066300020",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b877f23b63fb4b54b97861a07c780bf6",
-   "pubblicazione": "2026-11-17T14:00:00Z",
-   "scadenza": "2026-12-15T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 80,
-   "tag": [
-    "ricerca",
-    "ai-ml",
-    "requisiti"
-   ],
-   "motivi": [
-    "tecnologo",
-    "dottorat",
-    "ai",
-    "laurea magistrale"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 1,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 68/S, LM-60. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "68/S",
-    "LM-60"
-   ],
    "titolo_nomi": []
   },
   {
@@ -307,7 +267,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -347,7 +307,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -395,7 +355,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -437,7 +397,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -520,7 +480,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -555,7 +515,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -590,7 +550,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -625,7 +585,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -660,7 +620,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -695,7 +655,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -732,7 +692,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -740,49 +700,6 @@
    ],
    "titolo_nomi": [
     "Ingegneria Biomedica"
-   ]
-  },
-  {
-   "id": "inpa:eb2b61db84e044dfafba9aeac1bec9aa",
-   "media_id": "d4c4ab8c-677f-49f0-89a8-9dfdf49da035",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) CONCORSO PUBBLICO PER 1 INCARICO A TEMPO DETERMINATO, COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, TRE ANNI, EVENTUALMENTE PROROGABILI, BANDO FIS 3 “DEFINING THE FUNCTIONAL ROLES OF THE SH2-CONTAINING INOSITOL 5-PHOSPHATASE PARALOGS IN IPSC DERIVED MICROGLIA AND TRI-CULTURE BRAIN MODEL TO UNRAVEL RESILIENCE TRAITS AND MOLECULAR TARGETS IN NEURODEGENERATIVE DISEASES (SHIP-MIND)”,CUP C53C25000950001, CODICE FIS- 2024-02860 (26C_COLL_PROF_RIC_FIS_SHIP)",
-   "figura": "Collaboratore Professionale di Ricerca Sanitaria",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ATTRIBUZIONE DI N. 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI COLLABORATORE PROFESSIONALE DI RICERCA SANITARIA, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI, (E, COMUNQUE, NON OLTRE IL 29/09/2031), NELL’AMBITO DEL FONDO ITALIANO PER LA SCIENZA 2024-2025 (BANDO FIS 3) - PROGETTO “DEFINING THE FUNCTIONAL ROLES OF THE SH2-CONTAINING INOSITOL 5-PHOSPHATASE (SHIP) PARALOGS IN IPSC DERIVED MICROGLIA AND TRI-CULTURE BRAIN MODEL TO UNRAVEL RESILIENCE TRAITS AND MOLECULAR TARGETS IN NEURODEGENERATIVE DISEASE",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eb2b61db84e044dfafba9aeac1bec9aa",
-   "pubblicazione": "2026-11-13T14:40:00Z",
-   "scadenza": "2026-12-14T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 76,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "ricerca sanitaria",
-    "irccs",
-    "azienda ospedalier",
-    "collaboratore professionale di ricerca"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Titoli richiesti: Scienze Biologiche; Biotecnologie. Ingegneria biomedica non c'e'.",
-   "titolo_classi": [
-    "L-13",
-    "L-2"
-   ],
-   "titolo_nomi": [
-    "Scienze Biologiche",
-    "Biotecnologie"
    ]
   },
   {
@@ -814,7 +731,7 @@
     "statistic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -849,7 +766,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -891,7 +808,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -927,7 +844,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -939,52 +856,6 @@
     "Biologia",
     "Biotecnologie Industriali",
     "Biotecnologie Mediche"
-   ]
-  },
-  {
-   "id": "inpa:fdd467994b4e403283eab8ce7f99c0bc",
-   "media_id": "5e4fae97-e871-4308-8909-348a26f06c4a",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) CONCORSO PUBBLICO, PER 1 INCARICO A TEMPO DETERMINATO, RICERCATORE SANITARIO, TRE ANNI, EVENTUALMENTE PROROGABILI, BANDO FIS 3 - PROGETTO “DEFINING THE FUNCTIONAL ROLES OF THE SH2-CONTAINING INOSITOL 5-PHOSPHATASE PARALOGS IN IPSC DERIVED MICROGLIA AND TRI-CULTURE BRAIN MODEL TO UNRAVEL RESILIENCE TRAITS AND MOLECULAR TARGETS IN NEURODEGENERATIVE DISEASES (SHIP-MIND) ”,CUP C53C25000950001, CODICE FIS- 2024-02860. (26C_RIC_SAN_FIS_SHIP)",
-   "figura": "Ricercatore Sanitario",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L’ATTRIBUZIONE DI N. 1 INCARICO A TEMPO DETERMINATO, IN QUALITÀ DI RICERCATORE SANITARIO, DELLA DURATA DI TRE ANNI, EVENTUALMENTE PROROGABILI, (E, COMUNQUE, NON OLTRE IL 29/09/2031), NELL’AMBITO DEL FONDO ITALIANO PER LA SCIENZA 2024-2025 (BANDO FIS 3) - PROGETTO “DEFINING THE FUNCTIONAL ROLES OF THE SH2-CONTAINING INOSITOL 5-PHOSPHATASE (SHIP) PARALOGS IN IPSC DERIVED MICROGLIA AND TRI-CULTURE BRAIN MODEL TO UNRAVEL RESILIENCE TRAITS AND MOLECULAR TARGETS IN NEURODEGENERATIVE DISEASES - SHOVING HOMEOSTATIC P",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fdd467994b4e403283eab8ce7f99c0bc",
-   "pubblicazione": "2026-11-13T14:50:00Z",
-   "scadenza": "2026-12-14T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 66,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "ricercator",
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-13, LM-6, LM-8, LM-9. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-13",
-    "LM-6",
-    "LM-8",
-    "LM-9"
-   ],
-   "titolo_nomi": [
-    "Biologia",
-    "Biotecnologie Mediche",
-    "Biotecnologie Industriali",
-    "Chimica e Tecnologia Farmaceutiche"
    ]
   },
   {
@@ -1016,7 +887,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1052,12 +923,52 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia o Scienze Naturali o equivalente. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Biologia o Scienze Naturali o equivalente"
+   ]
+  },
+  {
+   "id": "inpa:e7c150d4dbe94c72b46c3289172b3ab6",
+   "media_id": "e3692943-676d-42bb-9dbc-17a1d73e0f36",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 9 mesi, per collaborare al progetto \"Approcci di intelligenza artificiale per la previsione prognostica individuale nelle malattie del motoneurone, AI4MNDs\" (U800A) da svolgersi presso l'U.O. Clinica Neurologica ed afferente all'U.O. Psicologia Clinica e Psicoterapia",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 9 mesi, per collaborare al progetto \"Approcci di intelligenza artificiale per la previsione prognostica individuale nelle malattie del motoneurone, AI4MNDs\" (U800A) da svolgersi presso l'U.O. Clinica Neurologica ed afferente all'U.O. Psicologia Clinica e Psicoterapia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e7c150d4dbe94c72b46c3289172b3ab6",
+   "pubblicazione": "2026-12-15T15:22:00Z",
+   "scadenza": "2027-01-04T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 62,
+   "tag": [
+    "ente-ricerca",
+    "ai-ml",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "intelligenza artificiale",
+    "azienda ospedalier"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-51"
+   ],
+   "titolo_nomi": [
+    "Psicologia"
    ]
   },
   {
@@ -1096,6 +1007,44 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:2310a81e176f46ad854491739e15f535",
+   "media_id": "40c6e183-2985-40b8-b90c-a6b94dd69ddd",
+   "fonte": "InPA",
+   "titolo": "Selezione Area delle Elevate Professionalità – Settore scientifico-tecnologico – Tempo determinato – Istituto di BioRobotica – Scuola Superiore Sant'Anna di Pisa",
+   "figura": "Elevata Professionalità - Settore scientifico-tecnologico",
+   "ente": "SCUOLA SUP. STUDI UNIV. E PERFEZIONAMENTO 'S.ANNA'",
+   "descrizione": "Selezione pubblica, per titoli ed esami, per l’assunzione di una unità di personale appartenente all’Area delle Elevate Professionalità, settore scientifico-tecnologico, con contratto di lavoro subordinato a tempo pieno e determinato della durata di dodici mesi, prorogabile ai sensi della normativa vigente, per le esigenze dell’Istituto di BioRobotica della Scuola nell’ambito del progetto BRIEFS: “ Biorobotics Research and Innovation Engineering Facilities South ”, cofinanziato dall’Unione Europea (Codice identificativo: 865_QIIR111_00108, CUP: J53C26000430007).",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2310a81e176f46ad854491739e15f535",
+   "pubblicazione": "2026-12-15T08:00:00Z",
+   "scadenza": "2027-01-28T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Pisa",
+   "provincia": "Pisa",
+   "km": 0,
+   "ambito": "provincia",
+   "punteggio": 56,
+   "tag": [
+    "ente-ricerca",
+    "ict"
+   ],
+   "motivi": [
+    "scuola superiore sant'anna",
+    "cineca",
+    "settore scientifico-tecnologico"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 43,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-6, LM-9. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-6",
+    "LM-9"
+   ],
+   "titolo_nomi": []
+  },
+  {
    "id": "inpa:4575dd3c3ee1438fb78ae4bda2fe3e5c",
    "media_id": "2cca59d4-2525-4f46-a777-3ae352a80b64",
    "fonte": "InPA",
@@ -1125,7 +1074,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1168,7 +1117,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1204,7 +1153,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1239,7 +1188,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Agrarie e Forestali. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1275,7 +1224,7 @@
     "area dei funzionari ed elevate qualifica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 26,
+   "giorni_rimasti": 25,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -1308,7 +1257,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1341,7 +1290,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1374,7 +1323,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 29,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1414,6 +1363,42 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:d3ff3f8b4f1a4e4bae13d9a0a538507a",
+   "media_id": "42157a2c-a54f-4027-8a92-f72c4b67f5e4",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al prog.“Implementazione di un modello di ultraselezione clinico-organizzativa per la riduzione delle liste d’attesa nella patologia mammaria benigna e a comportamento incerto mediante chirurgia ambulatoriale dedicata”(GA904)da svolgersi presso l’U.O. Cl. Chir. Senologica. RIAPERTURA TERMINI",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto “Implementazione di un modello di ultraselezione clinico-organizzativa per la riduzione delle liste d’attesa nella patologia mammaria benigna e a comportamento incerto mediante chirurgia ambulatoriale dedicata” (GA904) da svolgersi presso l’U.O. Clinica di Chirurgia Senologica. RIAPERTURA TERMINI",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d3ff3f8b4f1a4e4bae13d9a0a538507a",
+   "pubblicazione": "2026-12-15T15:58:00Z",
+   "scadenza": "2026-12-30T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia"
+   ]
+  },
+  {
    "id": "inpa:f10577a4cf374880a95a096e03635e7b",
    "media_id": "29457fd8-c90d-4261-83b4-e121339a315b",
    "fonte": "InPA",
@@ -1441,7 +1426,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Fisioterapia; professioni sanitarie della riabilitazione. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -1478,7 +1463,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1514,7 +1499,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1550,7 +1535,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1586,7 +1571,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1624,7 +1609,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1660,7 +1645,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1698,7 +1683,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1734,7 +1719,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1768,7 +1753,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1800,7 +1785,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1832,10 +1817,85 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:d8f7c80bad6648fd9565d77d2131848d",
+   "media_id": "77aa6da1-c501-40d9-9f9a-41a09ad7be63",
+   "fonte": "InPA",
+   "titolo": "CONCORSO PUBBLICO-TITOLI ED ESAMI,PER N. 1 ELEVATA PROFESSIONALITA'-SETT. SCIENT.-TECNOLOGICO, PRIOR. RIS. FF.AA.-TEMPO PIENO E INDETERM.,PER ESIGENZE AREA EDILIZIA E INFRASTRUTTURE-UNIV. DI PARMA",
+   "figura": "Elevata professionalità di ambito tecnico",
+   "ente": "Universita' degli Studi di Parma",
+   "descrizione": "La figura professionale richiesta, nel rispetto dei livelli di responsabilità e autonomia previsti dal vigente CCNL per la categoria di appartenenza sarà designata per le esigenze dell’Area Edilizia e Infrastrutture dell’Università di Parma e svolgerà, principalmente, le seguenti attività : - Responsabile unico del Progetto (RUP) del contratto di Partenariato Pubblico Privato riferito ai servizi energetici mediante EPC Energy Performance Contract ; - gestione dell’uso dell’energia utilizzata dall’Ateneo in modo efficiente nel ruolo di Energy Manager ; - gestione e aggiornamento del piano energ",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d8f7c80bad6648fd9565d77d2131848d",
+   "pubblicazione": "2026-12-15T23:01:00Z",
+   "scadenza": "2027-01-04T12:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Parma",
+   "provincia": "Parma",
+   "km": 121,
+   "ambito": "provincia",
+   "punteggio": 30,
+   "tag": [
+    "ai-ml"
+   ],
+   "motivi": [
+    "ai"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
+   "titolo_classi": [
+    "10/S",
+    "25/S",
+    "26/S",
+    "27/S",
+    "28/S",
+    "29/S",
+    "3/S",
+    "30/S",
+    "31/S",
+    "32/S",
+    "33/S",
+    "34/S",
+    "35/S",
+    "36/S",
+    "37/S",
+    "38/S",
+    "4/S",
+    "50/S",
+    "54/S",
+    "61/S",
+    "LM-10",
+    "LM-20",
+    "LM-21",
+    "LM-22",
+    "LM-23",
+    "LM-24",
+    "LM-25",
+    "LM-26",
+    "LM-27",
+    "LM-28",
+    "LM-29",
+    "LM-3",
+    "LM-30",
+    "LM-31",
+    "LM-32",
+    "LM-33",
+    "LM-34",
+    "LM-35",
+    "LM-4",
+    "LM-44",
+    "LM-48",
+    "LM-53"
+   ],
    "titolo_nomi": []
   },
   {
@@ -1864,7 +1924,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1898,7 +1958,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 24,
+   "giorni_rimasti": 23,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1929,7 +1989,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -1963,9 +2023,41 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:33c882849ddb45608d49cd1849e23358",
+   "media_id": "3d24a654-330e-495c-bb4a-ed219d87ee81",
+   "fonte": "InPA",
+   "titolo": "Attività scientifico-tecnologiche IRA-INAF in ambito di calcolo critico in astrofisica e radioastronomia con SKA e precursori Cod: 2026INAFTEC-IRA-CN-010",
+   "figura": "Dirigente Tecnologo I",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "descrizione": "Concorso pubblico, per titoli ed esame, per il reclutamento di una unità di personale da inquadrare nel profilo di \"Dirigente Tecnologo\", con contratto di lavoro a tempo determinato e regime di impegno a tempo pieno, della durata di 12 mesi eventualmente prorogabile Sede di Servizio: IRA Bologna",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=33c882849ddb45608d49cd1849e23358",
+   "pubblicazione": "2026-10-21T16:00:00Z",
+   "scadenza": "2026-12-30T22:00:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Bologna",
+   "provincia": "Bologna",
+   "km": 115,
+   "ambito": "provincia",
+   "punteggio": 26,
+   "tag": [
+    "ricerca"
+   ],
+   "motivi": [
+    "tecnologo"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 14,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
    "titolo_nomi": []
   },
@@ -1995,7 +2087,7 @@
     "post-doc"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
