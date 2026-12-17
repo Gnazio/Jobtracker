@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-16T15:52:56+00:00",
+ "aggiornato": "2026-12-17T11:31:29+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 354,
-  "pubblicati": 56,
+  "grezzi": 352,
+  "pubblicati": 53,
   "scartati_distanza": 39,
-  "scartati_profilo": 259,
+  "scartati_profilo": 260,
   "per_fascia": {
-   "alta": 20,
-   "buona": 11,
-   "possibile": 25
+   "alta": 19,
+   "buona": 10,
+   "possibile": 24
   },
   "per_titolo": {
-   "ignoto": 30,
+   "ignoto": 27,
    "escluso": 13,
    "ammesso": 13
   }
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 351,
+   "annunci": 349,
    "nota": null
   },
   {
@@ -109,7 +109,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -186,7 +186,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -232,7 +232,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -269,7 +269,7 @@
     "ingegneria informatic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria informatica o titolo. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -306,7 +306,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -346,7 +346,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -394,7 +394,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -436,7 +436,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -519,7 +519,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -554,7 +554,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -589,7 +589,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -624,7 +624,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -659,7 +659,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -694,7 +694,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -731,7 +731,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -740,41 +740,6 @@
    "titolo_nomi": [
     "Ingegneria Biomedica"
    ]
-  },
-  {
-   "id": "inpa:c1e2557d9f524ef090abe31d31b4551e",
-   "media_id": "3a6845f5-5a12-43d7-82d5-19d2d4eefee1",
-   "fonte": "InPA",
-   "titolo": "SELEZIONE PUBB. N. 1 INCAR. POST-DOC,ART. 22ter L.240/2010,TD 12 m,(GSD) 13/STAT-02 – STATISTICA ECONOMICA, (SSD) STAT-02/A STATISTICA ECONOMICA-DIP.TO SCIENZE ECONOM. E AZIENDALI-UNIV. PARMA",
-   "figura": "conferimento di Incarico Post-Doc",
-   "ente": "Universita' degli Studi di Parma",
-   "descrizione": "PEAT-GENIE svilupperà una piattaforma di intelligenza artificiale modulare e interoperabile per rendere accessibili e utilizzabili grandi quantità di dati ambientali provenienti da infrastrutture di ricerca (Copernicus, Destination Earth e fonti nazionali). Il sistema integra Digital Twin dedicati alle torbiere, in grado di simulare e prevedere dinamiche idrologiche, emissioni di gas serra, biodiversità e cambiamenti nell’uso del suolo. Attraverso interfacce basate su IA, gli utenti potranno interrogare i modelli in linguaggio naturale, esplorare scenari “what-if” e ricevere spiegazioni multil",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c1e2557d9f524ef090abe31d31b4551e",
-   "pubblicazione": "2026-12-01T23:01:00Z",
-   "scadenza": "2026-12-16T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Parma",
-   "provincia": "Parma",
-   "km": 121,
-   "ambito": "provincia",
-   "punteggio": 72,
-   "tag": [
-    "ricerca",
-    "ai-ml"
-   ],
-   "motivi": [
-    "post-doc",
-    "intelligenza artificiale",
-    "statistic"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
-   "titolo_classi": [],
-   "titolo_nomi": []
   },
   {
    "id": "inpa:888383fdf04c4ce5837c70bd79c6c99b",
@@ -805,7 +770,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -847,7 +812,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -883,7 +848,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-8, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -962,7 +927,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia o Scienze Naturali o equivalente. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1000,7 +965,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1074,7 +1039,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 43,
+   "giorni_rimasti": 42,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1113,7 +1078,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1156,49 +1121,11 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:4f60c548bdaa4fb3901479e958f4e839",
-   "media_id": "5935a1eb-9697-411b-9928-96457e91ceab",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio per laureato in chimica oppure in scienze e tecnologie farmaceutiche, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nucleare.",
-   "figura": "Borsista",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio per laureato in chimica oppure in scienze e tecnologie farmaceutiche, della durata di 6 mesi, per collaborare al progetto denominato \"Discovery and preclinical development of 18F-labeled PET ligands for selective targeting of brain estrogen receptors (DEEPER)\" (GA360) da svolgersi presso l'U.O. Medicina Nuclear",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4f60c548bdaa4fb3901479e958f4e839",
-   "pubblicazione": "2026-11-26T12:35:00Z",
-   "scadenza": "2026-12-16T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 52,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Scienze e Tecnologie Chimiche. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Scienze e Tecnologie Chimiche"
-   ]
   },
   {
    "id": "inpa:d422da8fb2af4281b6480e8ee4769111",
@@ -1227,7 +1154,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Agrarie e Forestali. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1296,7 +1223,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1329,7 +1256,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1402,6 +1329,78 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:255655247d50402fb3f1cf5852c21bdb",
+   "media_id": "4f5b2e1e-a1bd-40c5-8ee2-00876e755a3a",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico per l’attribuzione di incarico quinquennale, di direzione di Struttura Complessa, disciplina CARDIOCHIRURGIA, per la direzione e l’organizzazione della U.O.C. Chirurgia del cuore ad alta tecnologia dell’IRCCS Ospedale Policlinico San Martino dell’AOM (26P_CARDIOCHIR)",
+   "figura": "Incarico quinquennale di Direzione di Struttura Complessa",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico per l’attribuzione di incarico quinquennale, di direzione di Struttura Complessa, disciplina CARDIOCHIRURGIA, per la direzione e l’organizzazione della U.O.C. Chirurgia del cuore ad alta tecnologia dell’IRCCS Ospedale Policlinico San Martino dell’AOM (26P_CARDIOCHIR)",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=255655247d50402fb3f1cf5852c21bdb",
+   "pubblicazione": "2026-12-17T09:50:00Z",
+   "scadenza": "2027-01-16T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 30,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia e abilitazione all"
+   ]
+  },
+  {
+   "id": "inpa:82f103a54553468b834786af4c1b0677",
+   "media_id": "0ab6423e-2a11-422a-8e1d-bd2bb10f8df2",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico per l’attribuzione di incarico quinquennale, di direzione di Struttura Complessa, disciplina Urologia, per la direzione e l’organizzazione della U.O.C. Chirurgia Urologica ad Indirizzo Robotico dell’IRCCS Ospedale Policlinico San Martino dell’AOM (26P_CHIR_UROL)",
+   "figura": "Incarico quinquennale di Direzione di Struttura Complessa",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico per l’attribuzione di incarico quinquennale, di direzione di Struttura Complessa, disciplina Urologia, per la direzione e l’organizzazione della U.O.C. Chirurgia Urologica ad Indirizzo Robotico dell’IRCCS Ospedale Policlinico San Martino dell’AOM (26P_CHIR_UROL)",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=82f103a54553468b834786af4c1b0677",
+   "pubblicazione": "2026-12-17T09:40:00Z",
+   "scadenza": "2027-01-16T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Genova",
+   "provincia": "Genova",
+   "km": 139,
+   "ambito": "provincia",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 30,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
+   "titolo_classi": [],
+   "titolo_nomi": [
+    "Medicina e Chirurgia e abilitazione all"
+   ]
+  },
+  {
    "id": "inpa:d3ff3f8b4f1a4e4bae13d9a0a538507a",
    "media_id": "42157a2c-a54f-4027-8a92-f72c4b67f5e4",
    "fonte": "InPA",
@@ -1429,7 +1428,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1465,7 +1464,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Fisioterapia; professioni sanitarie della riabilitazione. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -1502,7 +1501,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1538,7 +1537,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1574,7 +1573,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1610,7 +1609,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1684,7 +1683,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1692,42 +1691,6 @@
    ],
    "titolo_nomi": [
     "Biologia"
-   ]
-  },
-  {
-   "id": "inpa:9f9b0f1523954be593cfe9ea8cfc9984",
-   "media_id": "a1124078-d1e1-406c-a44c-4bce47497b3e",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 4 incarichi libero-prof., di 12 mesi ciascuno, per professionisti in possesso di diploma di laurea in Medicina e Chirurgia e spec. nella disciplina di Medicina d'Emergenza-Urgenza o disciplina equipollente o affine, da assegnare alla S.C. Medicina d'Urgenza del plesso Villa Scassi e al Pronto Soccorso ed Osservazione breve Intensiva del plesso San Carlo.",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 4 incarichi libero-professionali, della durata di 12 mesi ciascuno, per professionisti in possesso di diploma di laurea in Medicina e Chirurgia e specializzazione nella disciplina di Medicina d'Emergenza-Urgenza o disciplina equipollente o affine, da assegnare alla S.C. Medicina d'Urgenza del plesso Villa Scassi e al Pronto Soccorso ed Osservazione breve Intensiva del plesso San Carlo.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f9b0f1523954be593cfe9ea8cfc9984",
-   "pubblicazione": "2026-11-26T13:48:00Z",
-   "scadenza": "2026-12-16T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 4,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
    ]
   },
   {
@@ -1758,7 +1721,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1824,7 +1787,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1856,7 +1819,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1965,7 +1928,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -2001,7 +1964,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2041,38 +2004,6 @@
    "titolo_classi": []
   },
   {
-   "id": "inpa:9e120e3f63454c8b8f7312ff97fe2ba7",
-   "media_id": "60f0a4ef-c846-451e-a554-2aa48f15ca23",
-   "fonte": "InPA",
-   "titolo": "Procedura di selezione conferimento di n.1 incarico post-doc (fascia 1), ai sensi dell’art. 22-bis della Legge 30.12.2010, n. 240, della durata di 12 mesi, per le esigenze del Progetto ERC Advanced Grant dal titolo StarDance Cod: 2026INAFINCPOS-OAA-StarDance-008",
-   "figura": "Incarico Post-Doc I° fascia",
-   "ente": "Istituto Nazionale di Astrofisica - INAF",
-   "descrizione": "Procedura di selezione pubblica, per titoli e colloquio, per il conferimento di un incarico postdoc (fascia 1) ai sensi dell’art. 22-bis della Legge 30.12.2010, n. 240, della durata di 12 mesi, eventualmente prorogabili/rinnovabili, per le esigenze del Progetto ERC Advanced Grant dal titolo “StarDance: the non-canonical evolution of stars in clusters” , titolo del programma di ricerca: “Connessione tra interazioni stellari, proprietà stellari, e chimica superficiale” Sede di Servizio: O.A. Arcetri",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e120e3f63454c8b8f7312ff97fe2ba7",
-   "pubblicazione": "2026-12-01T08:00:00Z",
-   "scadenza": "2026-12-16T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 26,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "post-doc"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
    "id": "inpa:f3e30bab448849aa958eb4ed12b1333f",
    "media_id": "4cf515ca-3fed-478e-97fc-b45b54bf204d",
    "fonte": "InPA",
@@ -2100,7 +2031,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2132,39 +2063,7 @@
     "tecnologo"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:f1aae5ae584742d18c917cd2cee29f8e",
-   "media_id": "4ad8e1aa-7b2e-48b7-a068-4b3d5ec17421",
-   "fonte": "InPA",
-   "titolo": "SELEZIONE PUBB. N. 1 INCAR. POST-DOC,ART. 22ter L.240/2010,TD 36 m,(GSD) 11/PSIC-01, PSIC-01/B – NEUROPSICOLOGIA E NEUROSCIENZE COGNITIVE-DIP. MEDICINA E CHIRURGIA-UNIV. PARMA",
-   "figura": "conferimento di Incarico Post-Doc",
-   "ente": "Universita' degli Studi di Parma",
-   "descrizione": "La percezione e la memoria si basano su molti degli stessi sistemi cerebrali, rendendo difficile stabilire dove finisce l’una e inizia l’altra. Questo confine è reso ancora più complesso dall’elaborazione delle informazioni visive da parte del cervello. Il progetto SteerMEM, finanziato da ERC, mira a spiegare il rapporto tra percezione visiva e memoria nelle scimmie. In particolare, utilizzerà l’elettrofisiologia, la microstimolazione intracorticale e l’IA per esplorare la corteccia inferotemporale e la corteccia peririnale nelle scimmie macaco. Studierà i meccanismi neurali alla base di quest",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f1aae5ae584742d18c917cd2cee29f8e",
-   "pubblicazione": "2026-12-01T23:01:00Z",
-   "scadenza": "2026-12-16T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Parma",
-   "provincia": "Parma",
-   "km": 121,
-   "ambito": "provincia",
-   "punteggio": 26,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "post-doc"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],

@@ -3026,5 +3026,31 @@
   "dottorato_affine": false,
   "caratteri": 13192,
   "letto_il": "2026-12-16"
+ },
+ "4f5b2e1e-a1bd-40c5-8ee2-00876e755a3a": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia e abilitazione all"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 60130,
+  "letto_il": "2026-12-17"
+ },
+ "0ab6423e-2a11-422a-8e1d-bd2bb10f8df2": {
+  "classi": [],
+  "nomi": [
+   "Medicina e Chirurgia e abilitazione all"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 58166,
+  "letto_il": "2026-12-17"
  }
 }
