@@ -3052,5 +3052,40 @@
   "dottorato_affine": false,
   "caratteri": 58166,
   "letto_il": "2026-12-17"
+ },
+ "29c7e9bc-d8e2-40cc-bf86-e21be40f7c13": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 115107,
+  "letto_il": "2026-12-22"
+ },
+ "cba00bcb-2789-41a1-9c6f-be2ae3fcbfee": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 158723,
+  "letto_il": "2026-12-22"
+ },
+ "9ea74e00-0bdc-4ade-8ee2-e4a5322004b0": {
+  "classi": [
+   "LM-17"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": true,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 57534,
+  "letto_il": "2026-12-22"
  }
 }
