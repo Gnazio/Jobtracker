@@ -1,28 +1,28 @@
 {
- "aggiornato": "2026-12-22T12:29:19+00:00",
+ "aggiornato": "2026-12-23T12:03:15+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 369,
+  "grezzi": 390,
   "pubblicati": 49,
-  "scartati_distanza": 37,
-  "scartati_profilo": 283,
+  "scartati_distanza": 45,
+  "scartati_profilo": 295,
   "per_fascia": {
-   "alta": 20,
-   "buona": 9,
+   "alta": 19,
+   "buona": 10,
    "possibile": 20
   },
   "per_titolo": {
-   "ignoto": 23,
-   "escluso": 13,
-   "ammesso": 13
+   "ignoto": 24,
+   "ammesso": 12,
+   "escluso": 13
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 367,
+   "annunci": 388,
    "nota": null
   },
   {
@@ -70,7 +70,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -109,51 +109,10 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:34d64fd6d4ae47a3b8dbc73bd0cb8a2e",
-   "media_id": "cc410fba-419a-49d7-984f-7d806c6c570e",
-   "fonte": "InPA",
-   "titolo": "Università di Pisa - selezione pubblica, per titoli ed esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Funzionari, settore scientifico-tecnologico presso il Centro per l'integrazione della Strumentazione Scientifica dell'Università di Pisa (CISUP), con riserva ai volontari del Servizio Civile Universale o Servizio Civile Nazionale.",
-   "figura": "Area dei Funzionari- Settore scientifico-tecnologico",
-   "ente": "Universita' di Pisa",
-   "descrizione": "Selezione pubblica, per titoli ed esami, per il reclutamento a tempo indeterminato di n. 1 unità di personale da inquadrare nell’Area dei Funzionari, settore scientifico-tecnologico presso il Centro per l'integrazione della Strumentazione Scientifica dell'Università di Pisa (CISUP), con riserva ai volontari del Servizio Civile Universale o Servizio Civile Nazionale. Le domande di ammissione alla selezione devono essere presentate esclusivamente tramite la piattaforma PICA https://pica.cineca.it/unipi/",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=34d64fd6d4ae47a3b8dbc73bd0cb8a2e",
-   "pubblicazione": "2026-11-23T08:00:00Z",
-   "scadenza": "2026-12-23T12:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 100,
-   "tag": [
-    "ente-ricerca",
-    "ai-ml",
-    "ict"
-   ],
-   "motivi": [
-    "università di pisa",
-    "cineca.",
-    "ai",
-    "area dei funzionari, settore scientifico",
-    "settore scientifico-tecnologico"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "L-13",
-    "LM-6"
-   ],
    "titolo_nomi": []
   },
   {
@@ -186,7 +145,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -232,7 +191,7 @@
     "ict"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -269,7 +228,7 @@
     "ingegneria informatic"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria informatica o titolo. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -306,7 +265,7 @@
     "ai"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -341,7 +300,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -381,7 +340,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -429,7 +388,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -471,7 +430,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -554,7 +513,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -589,7 +548,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -624,7 +583,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -659,7 +618,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -694,7 +653,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -729,7 +688,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -766,7 +725,7 @@
     "collaboratore professionale di ricerca"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando ammette Ingegneria Biomedica.",
    "titolo_classi": [
@@ -805,7 +764,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 10,
+   "giorni_rimasti": 9,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -847,7 +806,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -882,7 +841,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Ingegneria o Architettura. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -918,13 +877,50 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Biologia o Scienze Naturali o equivalente. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Biologia o Scienze Naturali o equivalente"
    ]
+  },
+  {
+   "id": "inpa:9f52c76a21094c998a64107cfdf1a6d5",
+   "media_id": "edeeadc1-baa3-43cc-adcc-815abeda7e35",
+   "fonte": "InPA",
+   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto Area dei Funzionari, Settore scientifico-tecnologico, profilo Psicologo, con contratto di lavoro a tempo indeterminato e pieno presso l'Università degli Studi di Siena, per le esigenze della Divisione Orientamento, sostegno allo studio e career service",
+   "figura": "1 Funzionario psicologo",
+   "ente": "Universita' degli Studi di Siena",
+   "descrizione": "Concorso pubblico, per titoli ed esami, per la copertura di n. 1 posto Area dei Funzionari, Settore scientifico-tecnologico, profilo Psicologo, con contratto di lavoro a tempo indeterminato e pieno presso l'Università degli Studi di Siena, per le esigenze della Divisione Orientamento, sostegno allo studio e career service. Attività da svolgere: Attività di sostegno psicologico individuale per offrire supporto alla comunità studentesca, comprendere e gestire situazioni di vita che generano disagio, stress o difficoltà emotive. Attività di sostegno psicologico di gruppo per condividere esperienz",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f52c76a21094c998a64107cfdf1a6d5",
+   "pubblicazione": "2026-12-22T14:00:00Z",
+   "scadenza": "2027-01-12T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Siena",
+   "provincia": "Siena",
+   "km": 87,
+   "ambito": "provincia",
+   "punteggio": 64,
+   "tag": [
+    "ente-ricerca",
+    "ict",
+    "requisiti"
+   ],
+   "motivi": [
+    "università degli studi di siena",
+    "area dei funzionari, settore scientific",
+    "settore scientifico-tecnologico",
+    "laurea magistrale"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 20,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
   },
   {
    "id": "inpa:e7c150d4dbe94c72b46c3289172b3ab6",
@@ -956,7 +952,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1030,7 +1026,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 37,
+   "giorni_rimasti": 36,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1069,7 +1065,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1083,36 +1079,34 @@
    "titolo_nomi": []
   },
   {
-   "id": "inpa:9e8879b3de7b4b8384504b1b3feb3b89",
-   "media_id": "c5424dca-ee6a-4c36-b302-51c984931573",
+   "id": "inpa:bba3d6422551470c9f05d146ce2f3c64",
+   "media_id": "1b87f1b9-5945-43db-a576-561ed2705973",
    "fonte": "InPA",
-   "titolo": "Azienda Ospedaliera Metropolitana (AOM) - Pubblica selezione, per titoli e colloquio, per n.1 borsa di studio, di 9 mesi, per collaborare al progetto di ricerca denominato \"Competenze, Accomodamenti, Riabilitazione vocazionale, Equità per il Lavoro -- C.A.R.E. - WORK. Dal Progetto di Vita a/la Presa in Carico Lavorativa: Percorsi e Strategie per l'inclusione delle Persone con Disabilità nella Sclerosi Multipla\" - BRIC INAIL 2025 ID 29 - 001993\" (GA334) presso l'U.O. Clinica Neurologica.",
-   "figura": "Borsa di studio",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di una borsa di studio, della durata di 9 mesi, per collaborare al progetto di ricerca denominato \"Competenze, Accomodamenti, Riabilitazione vocazionale, Equità per il Lavoro -- C.A.R.E. - WORK. Dal Progetto di Vita a/la Presa in Carico Lavorativa: Percorsi e Strategie per l'inclusione delle Persone con Disabilità nella Sclerosi Multipla\" - BRIC INAIL 2025 ID 29 - 001993\" (GA334) da svolgersi presso l'U.O. Clinica Neurologica.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9e8879b3de7b4b8384504b1b3feb3b89",
-   "pubblicazione": "2026-12-03T15:25:00Z",
-   "scadenza": "2026-12-22T23:59:00Z",
+   "titolo": "Concorso pubblico, per titoli ed esami, riservato esclusivamente ai soggetti appartenenti alle categorie di cui all’art. 1 della legge 68/99, Collaboratore Tecnico Enti di Ricerca VI liv. a tempo indeterminato per Biblioteche e Archivi Cod: 2026INAFCTER-OAA-Legge68-010",
+   "figura": "CTER VI livello",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "descrizione": "Indizione, ai sensi dell'articolo 1 della Legge 12 marzo 1999, numero 68, e smi di un concorso pubblico, per titoli ed esami, riservato esclusivamente ai soggetti appartenenti alle categorie di cui all’art. 1 della legge 68/99, per il reclutamento, con rapporto di lavoro a tempo indeterminato e tempo pieno, di un Collaboratore Tecnico Enti di Ricerca VI liv. a tempo indeterminato per Servizi , per le esigenze del per le esigenze del Servizio di Staff “Biblioteca per la Ricerca Scientifica” Sede di Servizio: O.A. Arcetri",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bba3d6422551470c9f05d146ce2f3c64",
+   "pubblicazione": "2026-12-23T08:00:00Z",
+   "scadenza": "2027-01-22T22:59:00Z",
    "stato": "Aperto",
    "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 52,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Firenze",
+   "provincia": "Firenze",
+   "km": 69,
+   "ambito": "provincia",
+   "punteggio": 48,
    "tag": [
     "ricerca",
-    "ente-ricerca",
-    "sanita"
+    "ai-ml"
    ],
    "motivi": [
-    "borsa di studio",
-    "irccs",
-    "azienda ospedalier"
+    "collaboratore tecnico enti di ricerca",
+    "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 0,
+   "giorni_rimasti": 30,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1145,7 +1139,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Agrarie e Forestali. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1154,37 +1148,45 @@
    ]
   },
   {
-   "id": "inpa:d4bb3de7c1f14ee0a67f930f7aba5047",
-   "media_id": "a0e68f28-caf2-476d-9f9e-beaef804d70c",
+   "id": "inpa:d69b076726a84b43ab32164d3e0bf70f",
+   "media_id": "54556b00-742e-4bad-9a82-0fff6a0cb773",
    "fonte": "InPA",
-   "titolo": "SELEZIONE PUBBLICA PER ESAMI PER L’ASSUNZIONE DI N. 1 UNITÀ DI PERSONALE CON PROFILO PROFESSIONALE DI SPECIALISTA DELLA COMUNICAZIONE ISTITUZIONALE – AREA DEI FUNZIONARI ED ELEVATE QUALIFICAZIONI - A TEMPO PIENO E INDETERMINATO PRESSO IL COMUNE DI TERRANUOVA BRACCIOLINI",
-   "figura": "Specialista della Comunicazione Istituzionale",
-   "ente": "Comune di Terranuova Bracciolini",
-   "descrizione": "È indetto un concorso pubblico, per soli esami, per l’assunzione di n. 1 (una) unità di personale non dirigenziale, a tempo pieno e indeterminato, con profilo professionale di Specialista della Comunicazione Istituzionale e con inquadramento nell’Area dei Funzionari ed Elevate Qualificazioni.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d4bb3de7c1f14ee0a67f930f7aba5047",
-   "pubblicazione": "2026-12-11T12:00:00Z",
-   "scadenza": "2027-01-10T12:00:00Z",
+   "titolo": "Concorso pubblico, per titoli ed esami, per n. 1 posto, Area dei Funzionari, settore scientifico-tecnologico, con contratto di lavoro subordinato a tempo indeterminato e pieno, per le esigenze del Dipartimento di Medicina Sperimentale e Clinica (DMSC) per le esigenze della Piattaforma di Sequenziamento per l’applicazione di tecnologie avanzate ad elevata produttività",
+   "figura": "Funzionario",
+   "ente": "Universita' degli Studi di Firenze",
+   "descrizione": "Concorso pubblico, per titoli ed esami, per n. 1 posto, Area dei Funzionari, settore scientifico-tecnologico, con contratto di lavoro subordinato a tempo indeterminato e pieno, per le esigenze del Dipartimento di Medicina Sperimentale e Clinica per le esigenze della Piattaforma di Sequenziamento per l’applicazione di tecnologie avanzate ad elevata produttività",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d69b076726a84b43ab32164d3e0bf70f",
+   "pubblicazione": "2026-12-23T10:00:00Z",
+   "scadenza": "2027-01-22T22:59:00Z",
    "stato": "Aperto",
    "posti": 1,
-   "procedura": "TITOLI",
-   "sede": "Arezzo",
-   "provincia": "Arezzo",
-   "km": 122,
+   "procedura": "TITOLI_ESAMI",
+   "sede": "Firenze",
+   "provincia": "Firenze",
+   "km": 69,
    "ambito": "provincia",
-   "punteggio": 48,
+   "punteggio": 46,
    "tag": [
-    "ai-ml",
-    "ict"
+    "ict",
+    "requisiti"
    ],
    "motivi": [
-    "ai",
-    "area dei funzionari ed elevate qualifica"
+    "area dei funzionari, settore scientific",
+    "settore scientifico-tecnologico",
+    "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 18,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
+   "giorni_rimasti": 30,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: 6/S, 9/S, LM-6, LM-9. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "6/S",
+    "9/S",
+    "L-13",
+    "L-2",
+    "LM-6",
+    "LM-9"
+   ],
    "titolo_nomi": []
   },
   {
@@ -1214,7 +1216,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1281,7 +1283,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 25,
+   "giorni_rimasti": 24,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1317,7 +1319,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 25,
+   "giorni_rimasti": 24,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1353,7 +1355,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1389,7 +1391,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Fisioterapia; professioni sanitarie della riabilitazione. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
@@ -1426,7 +1428,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1462,7 +1464,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1498,7 +1500,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1534,7 +1536,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1572,7 +1574,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1608,7 +1610,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1644,7 +1646,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 29,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1676,7 +1678,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1693,7 +1695,7 @@
    "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b581f5fff59461cbdead8eda3228b5c",
    "pubblicazione": "2026-12-22T23:01:00Z",
    "scadenza": "2027-01-07T22:59:00Z",
-   "stato": "In Apertura",
+   "stato": "Aperto",
    "posti": 1,
    "procedura": "TITOLI_COLLOQUIO",
    "sede": "Parma",
@@ -1708,7 +1710,7 @@
     "risonanza magnetica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 16,
+   "giorni_rimasti": 15,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1742,7 +1744,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1819,7 +1821,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1857,7 +1859,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1890,7 +1892,7 @@
     "laurea specialistica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1922,7 +1924,7 @@
     "tecnologo"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
