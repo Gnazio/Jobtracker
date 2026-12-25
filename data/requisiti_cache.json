@@ -3380,5 +3380,27 @@
   "dottorato_affine": false,
   "caratteri": 73482,
   "letto_il": "2026-12-24"
+ },
+ "62844cd8-8656-445a-aa17-a09460c41cbb": {
+  "classi": [
+   "20/S",
+   "23/S",
+   "30/S",
+   "35/S",
+   "45/S",
+   "LM-17",
+   "LM-18",
+   "LM-27",
+   "LM-32",
+   "LM-40"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": true,
+  "dottorato_affine": false,
+  "caratteri": 38414,
+  "letto_il": "2026-12-25"
  }
 }
