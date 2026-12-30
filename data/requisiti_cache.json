@@ -3446,5 +3446,80 @@
   "dottorato_affine": false,
   "caratteri": 55161,
   "letto_il": "2026-12-29"
+ },
+ "5bdd9f2a-9ef2-473b-b701-32990a0b1c0a": {
+  "classi": [],
+  "nomi": [
+   "Farmacia e Farmacia Industriale"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41225,
+  "letto_il": "2026-12-30"
+ },
+ "f08223a3-b337-4a9e-acf9-856757bdd809": {
+  "classi": [
+   "LM-21",
+   "LM-40",
+   "LM-44",
+   "LM-82"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41095,
+  "letto_il": "2026-12-30"
+ },
+ "ebe56399-0b9c-473b-b230-f2db501473a3": {
+  "classi": [
+   "LM-82"
+  ],
+  "nomi": [
+   "Scienze Statistiche"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41330,
+  "letto_il": "2026-12-30"
+ },
+ "7108e468-f9b3-471c-994a-43c5e5cf7e9b": {
+  "classi": [
+   "LM-51"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41247,
+  "letto_il": "2026-12-30"
+ },
+ "157782e6-1343-44cb-8ee6-9eea60160c1c": {
+  "classi": [
+   "LM-17",
+   "LM-18",
+   "LM-21",
+   "LM-32",
+   "LM-40",
+   "LM-82"
+  ],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 40736,
+  "letto_il": "2026-12-30"
  }
 }
