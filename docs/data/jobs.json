@@ -1,20 +1,20 @@
 {
- "aggiornato": "2026-12-30T12:38:11+00:00",
+ "aggiornato": "2026-12-31T12:56:50+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 431,
-  "pubblicati": 63,
-  "scartati_distanza": 52,
-  "scartati_profilo": 316,
+  "grezzi": 444,
+  "pubblicati": 50,
+  "scartati_distanza": 61,
+  "scartati_profilo": 333,
   "per_fascia": {
-   "alta": 27,
+   "alta": 18,
    "buona": 16,
-   "possibile": 20
+   "possibile": 16
   },
   "per_titolo": {
-   "ignoto": 27,
-   "ammesso": 16,
+   "ignoto": 21,
+   "ammesso": 9,
    "escluso": 20
   }
  },
@@ -22,7 +22,7 @@
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 428,
+   "annunci": 441,
    "nota": null
   },
   {
@@ -71,7 +71,7 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -107,7 +107,7 @@
     "istituto di fisiologia clinica"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -121,82 +121,6 @@
     "LM-40"
    ],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "media_id": "2ef9a1b8-91a4-4236-9477-1fec7c542ada",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.646 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.646 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI INGEGNERIA, ICT E TECNOLOGIE PER L’ENERGIA E I TRASPORTI (DIITET) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8820e7d3f4d64f2ab42f5e67a37fbcdc",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 6,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 92,
-   "tag": [
-    "ricerca",
-    "ente-ricerca",
-    "ict"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr",
-    "ict"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:e1d3148fd39d49718cfe4d08a83e6df4",
-   "media_id": "9f28cbff-92aa-406b-be78-562b1fbd612a",
-   "fonte": "InPA",
-   "titolo": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO TRIENNALE IN INGEGNERIA INFORMATICA PRESSO LA UOC NEURORADIOLOGIA",
-   "figura": "ingegnere informatico",
-   "ente": "Istituto Giannina Gaslini",
-   "descrizione": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO TRIENNALE IN INGEGNERIA INFORMATICA PRESSO LA UOC NEURORADIOLOGIA",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e1d3148fd39d49718cfe4d08a83e6df4",
-   "pubblicazione": "2026-12-16T11:05:00Z",
-   "scadenza": "2026-12-31T11:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 90,
-   "tag": [
-    "ricerca",
-    "ai-ml",
-    "ict"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "artificial intelligence",
-    "statistic",
-    "ingegneria informatic"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Ingegneria informatica o titolo. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Ingegneria informatica o titolo"
-   ]
   },
   {
    "id": "inpa:30b30212093449ffb18bc859eea3f604",
@@ -227,7 +151,7 @@
     "ai"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -262,7 +186,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -320,7 +244,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -360,7 +284,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -408,7 +332,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 11/S, 12/S, 14/S, 20/S, 27/S, 33/S, 6/S, 61/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -464,7 +388,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -506,7 +430,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 32/S, 50/S, 61/S, 62/S, LM-17, LM-29, LM-44. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -552,7 +476,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -594,7 +518,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 81/S, LM-13, LM-54, LM-71. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -636,7 +560,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -691,216 +615,6 @@
    ]
   },
   {
-   "id": "inpa:9f3cd9ae269a412cabce95564da248c3",
-   "media_id": "8b38f3f6-eb94-4f2a-85e1-57d6d82246c7",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.644 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.644 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE UMANE E SOCIALI, PATRIMONIO CULTURALE (DSU) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9f3cd9ae269a412cabce95564da248c3",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 3,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:37a0ceebe21b4e9f8508d52d8aef2c23",
-   "media_id": "6a20e86a-1698-44d7-8b08-a546e8043d1e",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.645 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.645 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 4 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO SCIENZE CHIMICHE E TECNOLOGIE DEI MATERIALI (DSCTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=37a0ceebe21b4e9f8508d52d8aef2c23",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 4,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "media_id": "d60192c2-a88b-4fd1-bb22-47328bf1a3cd",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.647 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.647 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIOMEDICHE (DSBM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5f72a0fc8f5d48c1b7611a5977aa69bc",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 3,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:b468aade966746e7b3ce74d2d179a2d1",
-   "media_id": "90c80b3f-88ea-4212-ad0b-b0ee34118437",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.648 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.648 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 3 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE BIO-AGROALIMENTARI (DISBA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b468aade966746e7b3ce74d2d179a2d1",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 3,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:efbbb3dc5ae549fc976910b0c0f58977",
-   "media_id": "2a7bc583-dcfc-4d2f-a3d4-fce7117efebf",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.649 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.649 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 8 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE FISICHE E TECNOLOGIE DELLA MATERIA (DSFTM) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efbbb3dc5ae549fc976910b0c0f58977",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 8,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:f806968982fd4239827d39246c2a27f0",
-   "media_id": "ba429193-60ca-4c11-ae05-1b5da58b4675",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.650 RIC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.650 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 6 UNITÀ DI PERSONALE CON PROFILO DI RICERCATORE III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI AL DIPARTIMENTO DI SCIENZE DI SCIENZE DEL SISTEMA TERRA E TECNOLOGIE PER L’AMBIENTE (DSSTTA) DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f806968982fd4239827d39246c2a27f0",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 6,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
    "id": "inpa:3ffc8ddfc006476c80a46d681093e7e6",
    "media_id": "5bdd9f2a-9ef2-473b-b701-32990a0b1c0a",
    "fonte": "InPA",
@@ -932,7 +646,7 @@
     "azienda ospedalier"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Farmacia e Farmacia Industriale. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -969,7 +683,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 24,
+   "giorni_rimasti": 23,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 23/S, 30/S, 35/S, 45/S, LM-17, LM-18, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1015,7 +729,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 1/S, 10/S, 12/S, 15/S, 16/S, 2/S, 21/S, 24/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1096,7 +810,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1138,7 +852,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 32/S, 61/S, 62/S, 81/S, LM-17, LM-29, LM-53. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1184,7 +898,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 27/S, 28/S, 32/S, 50/S, 61/S, 62/S, 81/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1205,41 +919,6 @@
     "LM-54",
     "LM-71"
    ],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:db5986409f2e434b9f95bdd5b39395cc",
-   "media_id": "eaf5d971-ebc7-4e4f-bf2e-b4abae9d9a9f",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 367.651 RIC",
-   "figura": "Tecnologo III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 367.651 RIC - CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER L'ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 15 UNITÀ DI PERSONALE CON PROFILO DI TECNOLOGO III LIVELLO PROFESSIONALE, PRESSO ISTITUTI AFFERENTI I DIPARTIMENTI DEL CONSIGLIO NAZIONALE DELLE RICERCHE.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db5986409f2e434b9f95bdd5b39395cc",
-   "pubblicazione": "2026-11-30T17:00:00Z",
-   "scadenza": "2026-12-30T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 15,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Nazionale",
-   "provincia": null,
-   "km": null,
-   "ambito": "nazionale",
-   "punteggio": 70,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "tecnologo",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
-   "titolo_classi": [],
    "titolo_nomi": []
   },
   {
@@ -1274,7 +953,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1284,42 +963,6 @@
     "LM-82"
    ],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:dedb72d9ae3547c39ea4c93b979ff335",
-   "media_id": "e6c520c6-707e-4c4d-ad65-d7cfc98c29b9",
-   "fonte": "InPA",
-   "titolo": "AVVISO PUBBLICO DI PROCEDURA DI VALUTAZIONE COMPARATIVA DI SOLI TITOLI PER IL CONFERIMENTO DI N. 1 INCARICO PER LO SVOLGIMENTO DI ATTIVITA’: Raccolta dati e digitalizzazione di comportamenti di apoidei selvatici dell’isola di Giannutri.",
-   "figura": "Laureati in Scienze della Natura o in BiologiaScienze Naturali o equivalente. Adeguata e comprovata esperienza col comportamento di insetti impollinatori derivante da tesi di laurea, attività pregressa, pubblicazioni che facilitino il compito di comprendere i comportamenti registrati dai ricercatori Ottime conoscenze informatiche in particolare dei programmi dedicati alla registrazione del comportamento animale (BORIS);",
-   "ente": "Universita' degli Studi di Firenze - Dipartimento d Biologia",
-   "descrizione": "raccogliere dati di campo in Febbraio-Marzo 2026 sul comportamento di foraggiamento di api selvatiche sull’Isola di Giannutri seguito da informatizzazione di dati presi sul campo da diversi partecipanti alla missione codificando i comportamenti registrati dai ricercatori seguendo una rigida scansione temporale e utilizzando il programma BORIS oltre che ai fogli di calcolo Excel. Non essendo possibile provvedere a un training di lunga durata è richiesta necessariamente esperienza pregressa con osservazioni comportamentali su plot di osservazione in campo e conoscenza approfondita del software d",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dedb72d9ae3547c39ea4c93b979ff335",
-   "pubblicazione": "2026-12-14T12:30:00Z",
-   "scadenza": "2026-12-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI",
-   "sede": "Firenze",
-   "provincia": "Firenze",
-   "km": 69,
-   "ambito": "provincia",
-   "punteggio": 64,
-   "tag": [
-    "ricerca",
-    "ai-ml"
-   ],
-   "motivi": [
-    "ricercator",
-    "ai"
-   ],
-   "fascia": "buona",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Biologia o Scienze Naturali o equivalente. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Biologia o Scienze Naturali o equivalente"
-   ]
   },
   {
    "id": "inpa:9f52c76a21094c998a64107cfdf1a6d5",
@@ -1352,7 +995,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1388,7 +1031,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1462,7 +1105,7 @@
     "programmator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1497,7 +1140,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1533,11 +1176,55 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
    "titolo_nomi": []
+  },
+  {
+   "id": "inpa:4d81d36d30324a1b836077277cbd8f7e",
+   "media_id": "2caa6276-139a-427c-a0cb-a78a2990345f",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Pubblica selezione, per titoli e colloquio, per l'assegnazione di n.2 borse di studio, della durata di 12 mesi, per collaborare al progetto di ricerca denominato \"Caratterizzazione biologica del carcinoma a mammario in trial clinici (STUDIO D8531C00002CAMBRIA-1;STUDIO D8535C00001CAMBRIA-2;STUDIO GS-US-592-6238-ASCENT-03, STUDIO D967UC00001-DESTINY) e in studi spontanei\" (GA904), da svolgersi presso U.O. Clinica di Oncologia Medica e S.S. Tumori Ereditari",
+   "figura": "Borsa di studio",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Pubblica selezione, per titoli e colloquio, per l'assegnazione di n. 2 borse di studio, della durata di 12 mesi, per collaborare al progetto di ricerca denominato \"Caratterizzazione biologica del carcinoma a mammario in trial clinici (STUDIO D8531C00002 CAMBRIA-1; STUDIO D8535C00001 CAMBRIA-2; STUDIO GS-US-592-6238-ASCENT-03, STUDIO D967UC00001 - DESTINY) e in studi spontanei\" (GA904), da svolgersi presso la U.O. Clinica di Oncologia Medica e la S.S. Tumori Ereditari",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4d81d36d30324a1b836077277cbd8f7e",
+   "pubblicazione": "2026-12-31T11:59:00Z",
+   "scadenza": "2027-01-20T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 2,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 52,
+   "tag": [
+    "ricerca",
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "borsa di studio",
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "buona",
+   "giorni_rimasti": 20,
+   "titolo_verdetto": "escluso",
+   "titolo_nota": "Classi ammesse: LM-13, LM-54, LM-6, LM-9. LM-21 non e' compresa.",
+   "titolo_classi": [
+    "LM-13",
+    "LM-54",
+    "LM-6",
+    "LM-9"
+   ],
+   "titolo_nomi": [
+    "Farmacia e Farmacia Industriale",
+    "Scienze Chimiche"
+   ]
   },
   {
    "id": "inpa:17336a6c75534b7bba85ad06a9230e45",
@@ -1569,7 +1256,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1609,7 +1296,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1647,7 +1334,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1690,7 +1377,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1731,7 +1418,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1764,7 +1451,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Agrarie e Forestali. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1799,7 +1486,7 @@
     "ii livello professionale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1834,7 +1521,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 23,
+   "giorni_rimasti": 22,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 6/S, 9/S, LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1875,7 +1562,7 @@
     "area dei funzionari, settore tecnico-inf"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 29,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1908,7 +1595,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1942,7 +1629,7 @@
     "università degli studi di modena"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 29,
+   "giorni_rimasti": 28,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1981,6 +1668,44 @@
    "titolo_classi": []
   },
   {
+   "id": "inpa:9c31c17f4790494587dc778da3c1a7d4",
+   "media_id": "c544b742-ac1a-4aa9-bfb7-b509f5c2e483",
+   "fonte": "InPA",
+   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Gestione e valutazione dei dati clinici, psicometrici e demografici dei pazienti affetti da psoriasi\" (GA904) da svolgersi presso l'U.O. Clinica Dermatologica.",
+   "figura": "Incarico libero professionale",
+   "ente": "IRCCS Ospedale Policlinico San Martino",
+   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Gestione e valutazione dei dati clinici, psicometrici e demografici dei pazienti affetti da psoriasi\" (GA904) da svolgersi presso l'U.O. Clinica Dermatologica.",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9c31c17f4790494587dc778da3c1a7d4",
+   "pubblicazione": "2026-12-30T14:40:00Z",
+   "scadenza": "2027-01-19T22:59:00Z",
+   "stato": "Aperto",
+   "posti": 1,
+   "procedura": "TITOLI_COLLOQUIO",
+   "sede": "Liguria (provincia da verificare)",
+   "provincia": null,
+   "km": 139,
+   "ambito": "regione",
+   "punteggio": 32,
+   "tag": [
+    "ente-ricerca",
+    "sanita"
+   ],
+   "motivi": [
+    "irccs",
+    "azienda ospedalier"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 19,
+   "titolo_verdetto": "ammesso",
+   "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
+   "titolo_classi": [
+    "LM-21"
+   ],
+   "titolo_nomi": [
+    "Ingegneria Biomedica"
+   ]
+  },
+  {
    "id": "inpa:255655247d50402fb3f1cf5852c21bdb",
    "media_id": "4f5b2e1e-a1bd-40c5-8ee2-00876e755a3a",
    "fonte": "InPA",
@@ -2008,7 +1733,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -2044,48 +1769,12 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Medicina e Chirurgia e abilitazione all"
-   ]
-  },
-  {
-   "id": "inpa:d3ff3f8b4f1a4e4bae13d9a0a538507a",
-   "media_id": "42157a2c-a54f-4027-8a92-f72c4b67f5e4",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al prog.“Implementazione di un modello di ultraselezione clinico-organizzativa per la riduzione delle liste d’attesa nella patologia mammaria benigna e a comportamento incerto mediante chirurgia ambulatoriale dedicata”(GA904)da svolgersi presso l’U.O. Cl. Chir. Senologica. RIAPERTURA TERMINI",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto “Implementazione di un modello di ultraselezione clinico-organizzativa per la riduzione delle liste d’attesa nella patologia mammaria benigna e a comportamento incerto mediante chirurgia ambulatoriale dedicata” (GA904) da svolgersi presso l’U.O. Clinica di Chirurgia Senologica. RIAPERTURA TERMINI",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d3ff3f8b4f1a4e4bae13d9a0a538507a",
-   "pubblicazione": "2026-12-15T15:58:00Z",
-   "scadenza": "2026-12-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
    ]
   },
   {
@@ -2116,121 +1805,13 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 1,
+   "giorni_rimasti": 0,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Titoli richiesti: Fisioterapia; professioni sanitarie della riabilitazione. Ingegneria biomedica non c'e'.",
    "titolo_classi": [],
    "titolo_nomi": [
     "Fisioterapia",
     "professioni sanitarie della riabilitazione"
-   ]
-  },
-  {
-   "id": "inpa:652825231408412095d2b5fb3ba1d65a",
-   "media_id": "dea0dd9e-98fd-46ce-b0d1-47e71a50d97f",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di proc. comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-prof., della durata di 6 mesi, per collaborare al progetto \"Ottimizzazione del trattamento dermochirurgico dei tumori cutanei mediante integrazione delle tecniche chirurgiche e ricostruttive con la valutazione clinico-dermoscopica, la tomografia a coerenza ottica confocale line-field e l'esame istologico\" (GA904) presso l'U.O. Cl. Dermatologica.",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 6 mesi, per collaborare al progetto \"Ottimizzazione del trattamento dermochirurgico dei tumori cutanei mediante integrazione delle tecniche chirurgiche e ricostruttive con la valutazione clinico-dermoscopica, la tomografia a coerenza ottica confocale line-field e l'esame istologico\" (GA904) da svolgersi presso l'U.O. Clinica Dermatologica.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=652825231408412095d2b5fb3ba1d65a",
-   "pubblicazione": "2026-12-10T15:07:00Z",
-   "scadenza": "2026-12-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
-   ]
-  },
-  {
-   "id": "inpa:810e18ecbfa14423a2c588b06034bbbd",
-   "media_id": "603ece2e-f08d-42e2-949f-b4186d0bdf94",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 2 incarichi libero-professionali, della durata di 24 mesi, per collaborare al progetto \"A Study of Atezolizumab Plus Cobimetinib and Vemurafenib in Previously Untreated Advanced BRAFv600 Mutation-Positive Patients with metastatic or unresectable locally advanced melanoma\"(D593B) da svolgersi presso l'U.O. Clinica Otorinolaringoiatrica.",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 2 incarichi libero-professionali, della durata di 24 mesi, per collaborare al progetto \"A Study of Atezolizumab Plus Cobimetinib and Vemurafenib in Previously Untreated Advanced BRAFv600 Mutation-Positive Patients with metastatic or unresectable locally advanced melanoma\"(D593B) da svolgersi presso l'U.O. Clinica Otorinolaringoiatrica.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=810e18ecbfa14423a2c588b06034bbbd",
-   "pubblicazione": "2026-12-10T14:53:00Z",
-   "scadenza": "2026-12-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 2,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
-   ]
-  },
-  {
-   "id": "inpa:42626e7350bd4bcd9fcbb4bdf90da08e",
-   "media_id": "da002d54-6e8d-4906-9a1e-0bf49c94cbee",
-   "fonte": "InPA",
-   "titolo": "AZIENDA OSPEDALIERA METROPOLITANA (AOM) - Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Assistenza Integrata a pazienti affetti da neoplasie del distretto toraco- polmonare, con particolare riferimento a trials clinici e attività di ricerca\" (GA904) da svolgersi presso l'U.O. Clinica di Oncologia Medica.",
-   "figura": "Incarico libero professionale",
-   "ente": "IRCCS Ospedale Policlinico San Martino",
-   "descrizione": "Avviso pubblico di procedura comparativa, per titoli e colloquio, per il conferimento di n. 1 incarico libero-professionale, della durata di 12 mesi, per collaborare al progetto \"Assistenza Integrata a pazienti affetti da neoplasie del distretto toraco- polmonare, con particolare riferimento a trials clinici e attività di ricerca\" (GA904) da svolgersi presso l'U.O. Clinica di Oncologia Medica.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42626e7350bd4bcd9fcbb4bdf90da08e",
-   "pubblicazione": "2026-12-10T14:40:00Z",
-   "scadenza": "2026-12-30T22:59:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Liguria (provincia da verificare)",
-   "provincia": null,
-   "km": 139,
-   "ambito": "regione",
-   "punteggio": 32,
-   "tag": [
-    "ente-ricerca",
-    "sanita"
-   ],
-   "motivi": [
-    "irccs",
-    "azienda ospedalier"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
-   "titolo_classi": [],
-   "titolo_nomi": [
-    "Medicina e Chirurgia"
    ]
   },
   {
@@ -2259,7 +1840,39 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
+   "titolo_verdetto": "ignoto",
+   "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
+   "titolo_classi": [],
+   "titolo_nomi": []
+  },
+  {
+   "id": "inpa:7413bec57bc745de9c89205ca6954c21",
+   "media_id": "a90dfc89-b4be-4dcf-8068-4896dca6ca33",
+   "fonte": "InPA",
+   "titolo": "COMUNE DI MODENA - SELEZIONE PUBBLICA PER SOLI ESAMI PER LA COPERTURA DI N. 3 POSTI A TEMPO INDETERMINATO NELL’AREA DEGLI ISTRUTTORI CON PROFILO PROFESSIONALE E POSIZIONE DI LAVORO DI ISTRUTTORE AMMINISTRATIVO",
+   "figura": "Istruttore Amministrativo",
+   "ente": "Comune di Modena",
+   "descrizione": "È indetta selezione pubblica per soli esami per la copertura di n. 3 posti a tempo indeterminato nell’Area degli Istruttori profilo professionale e posizione di lavoro di “Istruttore amministrativo”, di cui: - di n. 1 posto agli appartenenti alle categorie di cui all’art. 1, comma 1 lettere a) b) e d) della Legge 68/99 - ai militari di cui agli artt. 678, comma 9, e 1014, comma 1, del d.lgs. 66/2010 a scorrimento della graduatoria - agli operatori volontari che hanno concluso il servizio civile universale o nazionale senza demerito di cui all’art 18 comma 4 del dlgs n. 40/2017 a scorrimento de",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7413bec57bc745de9c89205ca6954c21",
+   "pubblicazione": "2026-12-31T09:30:00Z",
+   "scadenza": "2027-02-01T12:00:00Z",
+   "stato": "Aperto",
+   "posti": 3,
+   "procedura": "ESAMI",
+   "sede": "Modena",
+   "provincia": "Modena",
+   "km": 112,
+   "ambito": "provincia",
+   "punteggio": 30,
+   "tag": [
+    "ai-ml"
+   ],
+   "motivi": [
+    "ai"
+   ],
+   "fascia": "possibile",
+   "giorni_rimasti": 31,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2291,7 +1904,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 14,
+   "giorni_rimasti": 13,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2323,7 +1936,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -2355,7 +1968,7 @@
     "risonanza magnetica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 8,
+   "giorni_rimasti": 7,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -2389,7 +2002,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 4,
+   "giorni_rimasti": 3,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -2464,49 +2077,11 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
    "titolo_nomi": []
-  },
-  {
-   "id": "inpa:2970317a822a410dbc86d49ee1798918",
-   "media_id": "76e82eb3-c71b-464a-878e-5c202cb4eabd",
-   "fonte": "InPA",
-   "titolo": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN BIOLOGIA (LM-6) PRESSO LA UOC NEUROLOGIA PEDIATRICA E MALATTIE MUSCOLARI",
-   "figura": "Laureato magistrale in biologia",
-   "ente": "Istituto Giannina Gaslini",
-   "descrizione": "PUBBLICA SELEZIONE PER SOLI TITOLI PER IL CONFERIMENTO DI N. 1 BORSA DI STUDIO PER LAUREATO MAGISTRALE IN BIOLOGIA (LM-6) PRESSO LA UOC NEUROLOGIA PEDIATRICA E MALATTIE MUSCOLARI",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2970317a822a410dbc86d49ee1798918",
-   "pubblicazione": "2026-12-16T11:07:00Z",
-   "scadenza": "2026-12-31T11:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI",
-   "sede": "Genova",
-   "provincia": "Genova",
-   "km": 139,
-   "ambito": "provincia",
-   "punteggio": 30,
-   "tag": [
-    "ricerca",
-    "requisiti"
-   ],
-   "motivi": [
-    "borsa di studio",
-    "laurea magistrale"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: LM-6. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "LM-6"
-   ],
-   "titolo_nomi": [
-    "Biologia"
-   ]
   },
   {
    "id": "inpa:67f8b8726f574398892d45693db2aa52",
@@ -2536,42 +2111,10 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 9,
+   "giorni_rimasti": 8,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
-  },
-  {
-   "id": "inpa:33c882849ddb45608d49cd1849e23358",
-   "media_id": "3d24a654-330e-495c-bb4a-ed219d87ee81",
-   "fonte": "InPA",
-   "titolo": "Attività scientifico-tecnologiche IRA-INAF in ambito di calcolo critico in astrofisica e radioastronomia con SKA e precursori Cod: 2026INAFTEC-IRA-CN-010",
-   "figura": "Dirigente Tecnologo I",
-   "ente": "Istituto Nazionale di Astrofisica - INAF",
-   "descrizione": "Concorso pubblico, per titoli ed esame, per il reclutamento di una unità di personale da inquadrare nel profilo di \"Dirigente Tecnologo\", con contratto di lavoro a tempo determinato e regime di impegno a tempo pieno, della durata di 12 mesi eventualmente prorogabile Sede di Servizio: IRA Bologna",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=33c882849ddb45608d49cd1849e23358",
-   "pubblicazione": "2026-10-21T16:00:00Z",
-   "scadenza": "2026-12-30T22:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_ESAMI",
-   "sede": "Bologna",
-   "provincia": "Bologna",
-   "km": 115,
-   "ambito": "provincia",
-   "punteggio": 26,
-   "tag": [
-    "ricerca"
-   ],
-   "motivi": [
-    "tecnologo"
-   ],
-   "fascia": "possibile",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ignoto",
-   "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
-   "titolo_classi": [],
-   "titolo_nomi": []
   }
  ],
  "curati": [

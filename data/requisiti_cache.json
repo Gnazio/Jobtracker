@@ -3521,5 +3521,50 @@
   "dottorato_affine": false,
   "caratteri": 40736,
   "letto_il": "2026-12-30"
+ },
+ "2caa6276-139a-427c-a0cb-a78a2990345f": {
+  "classi": [
+   "LM-13",
+   "LM-54",
+   "LM-6",
+   "LM-9"
+  ],
+  "nomi": [
+   "Farmacia e Farmacia Industriale",
+   "Scienze Chimiche"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 41808,
+  "letto_il": "2026-12-31"
+ },
+ "c544b742-ac1a-4aa9-bfb7-b509f5c2e483": {
+  "classi": [
+   "LM-21"
+  ],
+  "nomi": [
+   "Ingegneria Biomedica"
+  ],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": true,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 42301,
+  "letto_il": "2026-12-31"
+ },
+ "a90dfc89-b4be-4dcf-8068-4896dca6ca33": {
+  "classi": [],
+  "nomi": [],
+  "errore": null,
+  "qualsiasi_magistrale": false,
+  "nome_titolo": false,
+  "dottorato": false,
+  "dottorato_affine": false,
+  "caratteri": 38536,
+  "letto_il": "2026-12-31"
  }
 }
