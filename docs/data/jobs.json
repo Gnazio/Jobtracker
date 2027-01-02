@@ -1,28 +1,28 @@
 {
- "aggiornato": "2027-01-01T13:29:11+00:00",
+ "aggiornato": "2027-01-02T12:01:16+00:00",
  "raggio_km": 150,
  "origine": "Pisa",
  "statistiche": {
-  "grezzi": 436,
-  "pubblicati": 49,
-  "scartati_distanza": 60,
-  "scartati_profilo": 327,
+  "grezzi": 428,
+  "pubblicati": 44,
+  "scartati_distanza": 59,
+  "scartati_profilo": 324,
   "per_fascia": {
-   "alta": 18,
+   "alta": 13,
    "buona": 15,
    "possibile": 16
   },
   "per_titolo": {
    "ignoto": 22,
-   "ammesso": 8,
-   "escluso": 19
+   "ammesso": 7,
+   "escluso": 15
   }
  },
  "errori_fonti": [],
  "fonti": [
   {
    "fonte": "InPA",
-   "annunci": 433,
+   "annunci": 425,
    "nota": null
   },
   {
@@ -71,55 +71,10 @@
     "laurea magistrale"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 13,
+   "giorni_rimasti": 12,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:399c14b0267c485d8fbe6e8ba84ec57b",
-   "media_id": "e742f715-a4ae-40c5-ab88-cc5b9b6a6639",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 331.5 RIC IFC",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 331.5 RIC IFC - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello, presso l'Istituto di Fisiologia Clinica, sede di Pisa.",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=399c14b0267c485d8fbe6e8ba84ec57b",
-   "pubblicazione": "2026-12-02T17:00:00Z",
-   "scadenza": "2027-01-01T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 96,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr",
-    "istituto di fisiologia clinica"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "ammesso",
-   "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
-   "titolo_classi": [
-    "23/S",
-    "26/S",
-    "35/S",
-    "45/S",
-    "LM-18",
-    "LM-21",
-    "LM-32",
-    "LM-40"
-   ],
    "titolo_nomi": []
   },
   {
@@ -151,7 +106,7 @@
     "ai"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 5,
+   "giorni_rimasti": 4,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nessuna classe elencata; il bando parla di dottorato di ricerca.",
    "titolo_classi": [],
@@ -186,7 +141,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -212,94 +167,6 @@
     "LM-7",
     "LM-71",
     "LM-8"
-   ],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:fb7ea3bb24684f68849a0d9a97c26204",
-   "media_id": "df7a0fc9-bf05-4142-bc1f-3d23a72686d6",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 331.7 RIC NANO",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 331.7 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello presso la sede principale di Pisa dell’Istituto Nanoscienze (NANO) del CNR nell’ambito del progetto di ricerca UE SPIN-FERT “Innovative practices, tools and products to boost soil fertility and peat ",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb7ea3bb24684f68849a0d9a97c26204",
-   "pubblicazione": "2026-12-02T17:00:00Z",
-   "scadenza": "2027-01-01T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 14/S, LM-13. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "14/S",
-    "LM-13"
-   ],
-   "titolo_nomi": [
-    "Farmacia e farmacia industriale"
-   ]
-  },
-  {
-   "id": "inpa:fb61e10622194a99a247cbf7c61d7da3",
-   "media_id": "c51087cf-978b-4392-8ab5-2cd8a8e17267",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 331.9 RIC NANO",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 331.9 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello presso la sede principale di Pisa dell’Istituto Nanoscienze (NANO) del CNR nell’ambito del progetto di ricerca UE ERCEA NODE “NanOengineering cutting-edge micro-Devices in the far-infrared through ad",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fb61e10622194a99a247cbf7c61d7da3",
-   "pubblicazione": "2026-12-02T17:00:00Z",
-   "scadenza": "2027-01-01T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 20/S, 30/S, 31/S, 32/S, 50/S, 61/S, LM-17, LM-27. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "20/S",
-    "30/S",
-    "31/S",
-    "32/S",
-    "50/S",
-    "61/S",
-    "LM-17",
-    "LM-27",
-    "LM-28",
-    "LM-29",
-    "LM-44",
-    "LM-53"
    ],
    "titolo_nomi": []
   },
@@ -332,7 +199,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 11/S, 12/S, 14/S, 20/S, 27/S, 33/S, 6/S, 61/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -388,7 +255,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -430,7 +297,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 32/S, 50/S, 61/S, 62/S, LM-17, LM-29, LM-44. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -442,48 +309,6 @@
     "LM-17",
     "LM-29",
     "LM-44",
-    "LM-53",
-    "LM-54"
-   ],
-   "titolo_nomi": []
-  },
-  {
-   "id": "inpa:d7d6b714e35343e1a562ee57809e1001",
-   "media_id": "67a650e9-6680-41f4-8220-6b7a467b8cb1",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 331.8 RIC NANO",
-   "figura": "Ricercatore III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 331.8 RIC NANO - Selezione per titoli e colloquio ai sensi dell'art. 8 del \"Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato\", per l'assunzione, ai sensi dell'art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di una unità di personale con profilo professionale di Ricercatore III livello, presso l’Istituto Nanoscienze (NANO) del CNR – Sede secondaria di Modena nell’ambito del Progetto UE MaterialsCommons “Federated Digital Infrastructure for European Advanced Materials Research and D",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d7d6b714e35343e1a562ee57809e1001",
-   "pubblicazione": "2026-12-02T17:00:00Z",
-   "scadenza": "2027-01-01T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Modena",
-   "provincia": "Modena",
-   "km": 112,
-   "ambito": "provincia",
-   "punteggio": 78,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "ricercator",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 20/S, 61/S, 62/S, LM-17, LM-53, LM-54. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "20/S",
-    "61/S",
-    "62/S",
-    "LM-17",
     "LM-53",
     "LM-54"
    ],
@@ -518,7 +343,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 14/S, 62/S, 81/S, LM-13, LM-54, LM-71. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -560,7 +385,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 21/S, 23/S, 25/S, 27/S, 29/S, 30/S, 31/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -646,7 +471,7 @@
     "azienda ospedalier"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Farmacia e Farmacia Industriale. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -683,7 +508,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 22,
+   "giorni_rimasti": 21,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 23/S, 30/S, 35/S, 45/S, LM-17, LM-18, LM-27. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -729,7 +554,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 1/S, 10/S, 12/S, 15/S, 16/S, 2/S, 21/S, 24/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -782,48 +607,6 @@
    "titolo_nomi": []
   },
   {
-   "id": "inpa:888383fdf04c4ce5837c70bd79c6c99b",
-   "media_id": "cd4c24af-dde9-45d7-84cd-34b3ef8a65f8",
-   "fonte": "InPA",
-   "titolo": "BANDO CNR N. 331.16 TEC ISTI",
-   "figura": "Tecnologo III livello professionale",
-   "ente": "Consiglio Nazionale delle Ricerche - CNR",
-   "descrizione": "BANDO CNR N. 331.16 TEC ISTI - Selezione per titoli e colloquio ai sensi dell’art. 8 del “Disciplinare concernente le assunzioni di personale con contratto di lavoro a tempo determinato”, per l’assunzione, ai sensi dell’art. 141 del CCNL del Comparto “Istruzione e Ricerca” 2019-2021, sottoscritto in data 18 gennaio 2024, di 1 unità di personale con profilo professionale di Tecnologo III livello, presso l’Istituto di Scienza e Tecnologie dell’Informazione “A. Faedo” del CNR (Pisa).",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=888383fdf04c4ce5837c70bd79c6c99b",
-   "pubblicazione": "2026-12-02T17:00:00Z",
-   "scadenza": "2027-01-01T17:00:00Z",
-   "stato": "Aperto",
-   "posti": 1,
-   "procedura": "TITOLI_COLLOQUIO",
-   "sede": "Pisa",
-   "provincia": "Pisa",
-   "km": 0,
-   "ambito": "provincia",
-   "punteggio": 70,
-   "tag": [
-    "ricerca",
-    "ente-ricerca"
-   ],
-   "motivi": [
-    "tecnologo",
-    "iii livello",
-    "cnr"
-   ],
-   "fascia": "alta",
-   "giorni_rimasti": 0,
-   "titolo_verdetto": "escluso",
-   "titolo_nota": "Classi ammesse: 13/S, 23/S, 35/S, LM-18, LM-19, LM-32. LM-21 non e' compresa.",
-   "titolo_classi": [
-    "13/S",
-    "23/S",
-    "35/S",
-    "LM-18",
-    "LM-19",
-    "LM-32"
-   ],
-   "titolo_nomi": []
-  },
-  {
    "id": "inpa:8633ee359ea1412883255e1903481b1d",
    "media_id": "a9e4c675-b9f7-494d-80e2-2eb0e91eb64c",
    "fonte": "InPA",
@@ -852,7 +635,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 32/S, 61/S, 62/S, 81/S, LM-17, LM-29, LM-53. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -898,7 +681,7 @@
     "cnr"
    ],
    "fascia": "alta",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 20/S, 27/S, 28/S, 32/S, 50/S, 61/S, 62/S, 81/S. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -953,7 +736,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -995,7 +778,7 @@
     "laurea magistrale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 11,
+   "giorni_rimasti": 10,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il PDF non contiene testo leggibile (scansione): da verificare a mano.",
    "titolo_classi": [],
@@ -1031,7 +814,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 3,
+   "giorni_rimasti": 2,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1105,7 +888,7 @@
     "programmator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1140,7 +923,7 @@
     "settore scientifico-tecnologico"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1176,7 +959,7 @@
     "primo ricercator"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 26,
+   "giorni_rimasti": 25,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1212,7 +995,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-13, LM-54, LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1256,7 +1039,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-82. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1296,7 +1079,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-51. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1334,7 +1117,7 @@
     "azienda ospedalier"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 17,
+   "giorni_rimasti": 16,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1375,7 +1158,7 @@
     "ai"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1408,7 +1191,7 @@
     "iii livello"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Scienze Agrarie e Forestali. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1443,7 +1226,7 @@
     "ii livello professionale"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 26,
+   "giorni_rimasti": 25,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1478,7 +1261,7 @@
     "laurea specialistica"
    ],
    "fascia": "buona",
-   "giorni_rimasti": 21,
+   "giorni_rimasti": 20,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: 6/S, 9/S, LM-6, LM-9. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1519,7 +1302,7 @@
     "area dei funzionari, settore tecnico-inf"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 28,
+   "giorni_rimasti": 27,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1552,7 +1335,7 @@
     "cineca."
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1586,7 +1369,7 @@
     "università degli studi di modena"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 27,
+   "giorni_rimasti": 26,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
@@ -1652,7 +1435,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 19,
+   "giorni_rimasti": 18,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1688,7 +1471,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 18,
+   "giorni_rimasti": 17,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -1726,7 +1509,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1762,7 +1545,7 @@
     "azienda ospedalier"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 15,
+   "giorni_rimasti": 14,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Il bando sembra chiedere: Medicina e Chirurgia e abilitazione all. Da verificare nel PDF.",
    "titolo_classi": [],
@@ -1796,7 +1579,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1828,7 +1611,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 30,
+   "giorni_rimasti": 29,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1860,7 +1643,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 12,
+   "giorni_rimasti": 11,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1892,7 +1675,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 26,
+   "giorni_rimasti": 25,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Nel PDF non ho trovato i titoli richiesti: da verificare a mano.",
    "titolo_classi": [],
@@ -1924,7 +1707,7 @@
     "risonanza magnetica"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 6,
+   "giorni_rimasti": 5,
    "titolo_verdetto": "escluso",
    "titolo_nota": "Classi ammesse: LM-17. LM-21 non e' compresa.",
    "titolo_classi": [
@@ -1958,7 +1741,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 2,
+   "giorni_rimasti": 1,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Il bando elenca LM-21 fra le classi ammesse.",
    "titolo_classi": [
@@ -2033,7 +1816,7 @@
     "ai"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 20,
+   "giorni_rimasti": 19,
    "titolo_verdetto": "ammesso",
    "titolo_nota": "Nessuna classe richiesta: ammessa qualunque laurea magistrale.",
    "titolo_classi": [],
@@ -2067,7 +1850,7 @@
     "laurea magistrale"
    ],
    "fascia": "possibile",
-   "giorni_rimasti": 7,
+   "giorni_rimasti": 6,
    "titolo_verdetto": "ignoto",
    "titolo_nota": "Bando senza PDF allegato: requisiti da verificare.",
    "titolo_classi": []
